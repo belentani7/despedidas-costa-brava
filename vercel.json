@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "_site",
+  "framework": "eleventy",
+  "installCommand": "npm install",
+  "devCommand": "npm run dev",
+  "github": {
+    "enabled": true,
+    "autoAlias": true
+  }
+}
