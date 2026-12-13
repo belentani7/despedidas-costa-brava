@@ -41,3 +41,10 @@ tmp/
 temp/
 *.tmp
 .vercel
+# === Higiene NOIACORE (2026-12-13) ===
+*.bak-*
+*.backup-*
+.env
+.env.*
+!.env.example
+!.env.sample
