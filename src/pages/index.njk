@@ -1,0 +1,293 @@
+---
+layout: base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "/{{ lang }}/index.html"
+---
+{% set t = locales[lang] %}
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="hero-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="nightsky" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sky-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sky-bottom)"/>
+      </linearGradient>
+      <linearGradient id="nightsea" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sea-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sea-bottom)"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#nightsky)"/>
+    <circle cx="930" cy="170" r="72" style="fill: var(--hero-sun)" opacity=".9"/>
+    <g style="fill: var(--hero-land)" opacity=".92">
+      <path d="M0 540 L120 470 240 520 360 462 470 540Z"/>
+      <path d="M760 545 L890 480 1010 528 1120 492 1200 540 V560 H760Z"/>
+    </g>
+    <path d="M0 560 Q300 500 600 560 T1200 560 V800 H0Z" fill="url(#nightsea)"/>
+    <path d="M0 606 Q300 552 600 606 T1200 606" style="fill: var(--hero-sea-top)" opacity=".55"/>
+    <g style="fill: var(--hero-land)" opacity=".85">
+      <path d="M470 566 L740 566 716 592 494 592Z"/>
+      <path d="M604 566 V470 l-4 0 0 96Z"/>
+      <path d="M606 476 L706 560 606 560Z"/>
+    </g>
+  </svg>
+
+  <div class="container hero-content">
+    <span class="section-label">{{ t.hero.eyebrow }}</span>
+    <h1 id="hero-title" class="hero-title">{{ t.hero.title }}</h1>
+    <p class="hero-subtitle lead">{{ t.hero.subtitle }}</p>
+    <div class="hero-actions">
+      <a href="#packs" class="btn btn-primary btn-lg">{{ t.hero.cta }}</a>
+      <a href="#ruta" class="btn btn-outline btn-lg">{{ t.hero.ctaAlt }}</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>{{ t.hero.scrollHint }}</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M19 12l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Packs -->
+<section id="packs" class="section" aria-labelledby="packs-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.site.season }}</span>
+      <h2 id="packs-title" class="section-title">{{ t.packs.title }}</h2>
+      <p class="section-lede">{{ t.packs.subtitle }}</p>
+    </header>
+
+    <div class="grid grid-2">
+      {% for item in t.packs.items %}
+      <article class="card pack-card reveal">
+        <div class="card-body">
+          <div class="pack-head">
+            <h3 class="card-title">{{ item.title }}</h3>
+            {% if item.price %}
+            <p class="pack-price"><span class="pack-price-value">{{ item.price }}</span><span class="pack-price-note">{{ item.priceNote }}</span></p>
+            {% else %}
+            <p class="pack-price"><span class="pack-price-note">{{ item.priceNote }}</span></p>
+            {% endif %}
+          </div>
+
+          <p class="card-text">{{ item.description }}</p>
+
+          <dl class="pack-meta">
+            <div><dt>{{ t.packs.labels.duration }}</dt><dd>{{ item.duration }}</dd></div>
+            <div><dt>{{ t.packs.labels.capacity }}</dt><dd>{{ item.capacity }}</dd></div>
+            <div><dt>{{ t.packs.labels.boarding }}</dt><dd>{{ item.boarding }}</dd></div>
+          </dl>
+
+          <p class="pack-includes-title">{{ t.packs.labels.includes }}</p>
+          <ul class="pack-includes">
+            {% for line in item.includes %}
+            <li>{{ line }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        <div class="card-body pack-actions">
+          <a href="#reservas" class="btn btn-primary" data-book-item="{{ item.id }}">{{ t.packs.labels.book }}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <p class="small pack-note">{{ t.packs.weekendNote }}</p>
+  </div>
+</section>
+
+<!-- La ruta -->
+<section id="ruta" class="section" style="background: var(--color-panel);" aria-labelledby="route-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.route.subtitle }}</span>
+      <h2 id="route-title" class="section-title">{{ t.route.title }}</h2>
+      <p class="section-lede">{{ t.route.intro }}</p>
+    </header>
+
+    <div class="grid grid-2">
+      <div>
+        <h3 class="small">{{ t.route.stopsLabel }}</h3>
+        <ol class="route-stops">
+          {% for stop in t.route.stops %}
+          <li>{{ stop }}</li>
+          {% endfor %}
+        </ol>
+      </div>
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">{{ t.route.anchorTitle }}</h3>
+          <p class="card-text">{{ t.route.anchorText }}</p>
+          <p class="small muted">{{ t.route.note }}</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Actividades acuáticas -->
+<section id="actividades" class="section" aria-labelledby="activities-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">{{ t.activities.subtitle }}</span>
+      <h2 id="activities-title" class="section-title">{{ t.activities.title }}</h2>
+    </header>
+
+    <div class="grid grid-4">
+      {% for act in t.activities.items %}
+      <article class="card reveal">
+        <div class="card-body">
+          <h3 class="card-title">{{ act.title }}</h3>
+          <p class="card-text">{{ act.description }}</p>
+          <div class="card-meta">
+            <span class="card-meta-item">{{ t.activities.labels.capacity }}: {{ act.capacity }}</span>
+            <span class="card-meta-item">{{ t.activities.labels.adrenaline }}: {{ t.activities.adrenaline[act.adrenaline] }}</span>
+          </div>
+          {% if act.price %}
+          <p class="badge badge-accent">{{ act.price }}</p>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Datos verificados -->
+<section id="datos" class="section" style="background: var(--color-panel);" aria-labelledby="facts-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="facts-title" class="section-title">{{ t.facts.heading }}</h2>
+    </header>
+    <dl class="grid grid-4">
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label1 }}</dt><dd class="card-title">{{ t.facts.value1 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label2 }}</dt><dd class="card-title">{{ t.facts.value2 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label3 }}</dt><dd class="card-title">{{ t.facts.value3 }}</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">{{ t.facts.label4 }}</dt><dd class="card-title">{{ t.facts.value4 }}</dd></div></div>
+    </dl>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="faq-title" class="section-title">{{ t.faq.title }}</h2>
+      <p class="section-lede">{{ t.faq.subtitle }}</p>
+    </header>
+
+    <div class="faq-list">
+      {% for item in t.faq.items %}
+      <details class="faq-item reveal">
+        <summary class="faq-question">{{ item.q }}</summary>
+        <div class="faq-answer">
+          <p>{{ item.a }}</p>
+        </div>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Reservas -->
+<section id="reservas" class="section" style="background: var(--color-panel);" aria-labelledby="booking-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="booking-title" class="section-title">{{ t.booking.title }}</h2>
+      <p class="section-lede">{{ t.booking.subtitle }}</p>
+    </header>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">{{ t.booking.onlineTitle }}</h3>
+          <p class="card-text">{{ t.booking.onlineText }}</p>
+          <p class="badge badge-primary">{{ t.booking.onlinePending }}</p>
+          <div class="booking-actions">
+            <a class="btn btn-primary" href="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}" target="_blank" rel="noopener noreferrer">{{ t.booking.whatsappCta }}</a>
+            <a class="btn btn-outline" href="tel:{{ t.site.phone | replace(' ', '') }}">{{ t.booking.phoneCta }} {{ t.site.phone }}</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">{{ t.contact.title }}</h3>
+          <address style="font-style: normal;">
+            <strong>{{ t.site.legalName }}</strong><br>
+            {{ t.contact.address }}<br>
+            {{ t.contact.phoneLabel }}: <a href="tel:{{ t.site.phone | replace(' ', '') }}">{{ t.site.phone }}</a><br>
+            {{ t.contact.whatsappLabel }}: <a href="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}" target="_blank" rel="noopener noreferrer">{{ t.site.whatsapp }}</a><br>
+            {{ t.contact.emailLabel }}: <a href="mailto:{{ t.site.email }}">{{ t.site.email }}</a>
+          </address>
+          <p class="small muted">{{ t.booking.hours }}</p>
+          <div class="booking-actions">
+            <a class="btn btn-outline" href="mailto:{{ t.site.email }}">{{ t.booking.emailCta }}</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Asistente de IA -->
+<section class="assistant" data-assistant>
+  <button type="button" class="assistant-launch" data-assistant-open aria-expanded="false" aria-controls="assistant-panel">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/>
+    </svg>
+    <span>{{ t.assistant.open }}</span>
+  </button>
+
+  <div class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="true" aria-labelledby="assistant-title" hidden
+       data-endpoint="/api/ai.php"
+       data-tts-endpoint="/api/tts.php"
+       data-lang="{{ lang }}"
+       data-whatsapp="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}">
+    <header class="assistant-head">
+      <span class="assistant-avatar" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 17h16c-2 3.4-4.7 5-8 5s-6-1.6-8-5Z"/>
+          <path d="M12 17V6"/>
+          <path d="M12 7.5 19 12h-7Z"/>
+        </svg>
+      </span>
+      <div class="assistant-identity">
+        <h2 id="assistant-title">{{ t.assistant.title }}</h2>
+        <p class="assistant-presence"><span class="assistant-dot" aria-hidden="true"></span><span data-assistant-status>{{ t.assistant.statusOnline }}</span></p>
+      </div>
+      <button type="button" class="assistant-icon" data-assistant-voice aria-pressed="false" aria-label="{{ t.assistant.voiceOn }}" title="{{ t.assistant.voiceOn }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+          <path d="M17 8.5a5 5 0 0 1 0 7"/>
+          <path d="M20 6a9 9 0 0 1 0 12"/>
+        </svg>
+      </button>
+      <button type="button" class="assistant-icon" data-assistant-close aria-label="{{ t.assistant.close }}" title="{{ t.assistant.close }}">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions" data-assistant-log></div>
+
+    <ul class="assistant-suggestions" data-assistant-suggestions aria-label="{{ t.assistant.quickReplies }}"></ul>
+
+    <form class="assistant-form" data-assistant-form>
+      <label class="visually-hidden" for="assistant-input">{{ t.assistant.placeholder }}</label>
+      <input id="assistant-input" data-assistant-input type="text" maxlength="600" autocomplete="off" placeholder="{{ t.assistant.placeholder }}" required>
+      <button type="submit" class="btn btn-primary">{{ t.assistant.send }}</button>
+    </form>
+
+    <p class="assistant-note">{{ t.assistant.disclaimer }}</p>
+    <script type="application/json" data-assistant-labels>{{ t.assistant | json | safe }}</script>
+  </div>
+</section>

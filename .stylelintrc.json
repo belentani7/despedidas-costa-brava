@@ -1,0 +1,18 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "color-hex-length": "short",
+    "selector-class-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+    "custom-property-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$",
+    "declaration-block-no-duplicate-properties": true,
+    "declaration-empty-line-before": "never",
+    "rule-empty-line-before": ["always-multi-line", { "except": ["first-nested"] }],
+    "at-rule-empty-line-before": ["always", { "except": ["blockless-after-same-name-blockless", "first-nested"] }],
+    "comment-empty-line-before": ["always", { "except": ["first-nested"] }],
+    "max-nesting-depth": 3,
+    "selector-max-compound-selectors": 4,
+    "selector-max-id": 0,
+    "no-descending-specificity": null
+  },
+  "ignoreFiles": ["_site/**", "node_modules/**", "dist/**"]
+}

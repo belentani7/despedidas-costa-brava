@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="{{ lang | default('es') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% set currentLang = lang | default('es') %}
+  {% set t = locales[currentLang] %}
+  <meta name="description" content="{{ t.site.description }}">
+  <meta name="theme-color" content="#0a0713">
+  <link rel="canonical" href="{{ t.site.url }}">
+  {% for code, name in t.site.languages %}
+  <link rel="alternate" hreflang="{{ code }}" href="{{ t.site.url | replace('/' + currentLang + '/', '/' + code + '/') }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ t.site.url | replace('/' + currentLang + '/', '/es/') }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ t.site.name }} · {{ t.site.tagline }}">
+  <meta property="og:description" content="{{ t.site.description }}">
+  <meta property="og:url" content="{{ t.site.url }}">
+  <meta property="og:locale" content="{{ currentLang }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ t.site.name }} · {{ t.site.tagline }}">
+  <meta name="twitter:description" content="{{ t.site.description }}">
+
+  <title>{{ t.site.name }} · {{ t.site.tagline }}</title>
+
+  <link rel="preconnect" href="https://wa.me" crossorigin>
+  <link rel="preload" href="/assets/css/tokens.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/widgets.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/widgets.css">
+  </noscript>
+
+  {% criticalCSS %}
+  {% jsonld currentLang %}
+
+  <noscript>
+    <style>.reveal{opacity:1 !important;transform:none !important}</style>
+  </noscript>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='17' fill='none' stroke='%23f0b429' stroke-width='2'/%3E%3Cpath d='M9 24h22c-3 5-8 7-11 7s-8-2-11-7Z' fill='%23f0b429'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='17' fill='none' stroke='%23f0b429' stroke-width='2'/%3E%3Cpath d='M9 24h22c-3 5-8 7-11 7s-8-2-11-7Z' fill='%23f0b429'/%3E%3C/svg%3E">
+</head>
+<body class="party">
+  <a class="skip-link" href="#main">{{ 'Saltar al contenido' if currentLang == 'es' else ('Salta al contingut' if currentLang == 'ca' else ('Zum Inhalt springen' if currentLang == 'de' else 'Skip to content')) }}</a>
+
+  {% include "header.njk" %}
+
+  <main id="main" tabindex="-1">
+    {{ content | safe }}
+  </main>
+
+  {% include "footer.njk" %}
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

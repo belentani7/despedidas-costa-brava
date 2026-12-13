@@ -1,0 +1,20 @@
+---
+layout: false
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {% for locale in languages %}
+  <url>
+    <loc>https://despedidascostabrava.com/{{ locale }}/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    {% for alt in languages %}
+    <xhtml:link rel="alternate" hreflang="{{ alt }}" href="https://despedidascostabrava.com/{{ alt }}/"/>
+    {% endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://despedidascostabrava.com/es/"/>
+  </url>
+  {% endfor %}
+</urlset>

@@ -1,0 +1,26 @@
+<footer class="footer" role="contentinfo">
+  <div class="container footer-content">
+    <div>
+      <p class="footer-brand">{{ t.site.legalName }}</p>
+      <address style="font-style: normal;">
+        {{ t.site.address }}<br>
+        <a href="tel:{{ t.site.phone | replace(' ', '') }}">{{ t.site.phone }}</a> ·
+        <a href="tel:{{ t.site.phoneAlt | replace(' ', '') }}">{{ t.site.phoneAlt }}</a><br>
+        <a href="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}" target="_blank" rel="noopener noreferrer">{{ t.contact.whatsappLabel }} {{ t.site.whatsapp }}</a><br>
+        <a href="mailto:{{ t.site.email }}">{{ t.site.email }}</a>
+      </address>
+    </div>
+
+    <nav class="footer-links" aria-label="{{ t.footer.legal }}">
+      <a href="#reservas">{{ t.booking.title }}</a>
+      <a href="#faq">{{ t.nav.faq }}</a>
+      <a href="https://www.instagram.com/bluesail_costabravasl" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/BlueSailCostaBrava" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+
+    <div>
+      <p class="footer-made">{{ t.footer.madeWith }}</p>
+      <p class="footer-copyright">{{ t.footer.copyright }}</p>
+    </div>
+  </div>
+</footer>

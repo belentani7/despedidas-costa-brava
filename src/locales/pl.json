@@ -1,0 +1,319 @@
+{
+  "site": {
+    "name": "Despedidas Costa Brava",
+    "tagline": "Blanes · Lloret de Mar · Tossa de Mar",
+    "description": "Despedidas de soltero y soltera en barco en la Costa Brava. Ruta Party Boat privada, Catamaran Party, fin de semana con alojamiento y actividades acuáticas. Bluesail Costa Brava SL.",
+    "url": "https://despedidascostabrava.com/es/",
+    "phone": "+34 972 108 647",
+    "phoneAlt": "+34 644 022 889",
+    "whatsapp": "+34 657 852 904",
+    "email": "info@bluesailcostabrava.com",
+    "legalName": "Bluesail Costa Brava SL",
+    "cif": "B-55098347",
+    "address": "Esplanada del port s/n, 17300 Blanes (Girona)",
+    "season": "Temporada od 1 kwietnia do 30 października",
+    "languages": {
+      "es": "Español",
+      "ca": "Català",
+      "en": "English",
+      "fr": "Français",
+      "de": "Deutsch",
+      "nl": "Nederlands",
+      "it": "Italiano",
+      "pt": "Português",
+      "pl": "Polski",
+      "ru": "Русский",
+      "sv": "Svenska"
+    }
+  },
+  "nav": {
+    "packs": "Pakiety",
+    "route": "Trasa",
+    "activities": "Aktywności",
+    "weekend": "Weekend",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "cta": "Rezerwuj"
+  },
+  "hero": {
+    "eyebrow": "Bluesail Costa Brava",
+    "title": "Wyjazdy statkiem na Costa Brava",
+    "subtitle": "Prywatny statek, katamaran z DJ-em i kaly Tossa z Blanes i Lloret de Mar. Ceny publikowane, bez niespodzianek.",
+    "cta": "Zobacz pakiety i ceny",
+    "ctaAlt": "Ruta del Contrabando",
+    "scrollHint": "Przewiń, aby zobaczyć pakiety"
+  },
+  "packs": {
+    "title": "Pakiety pożegnalne",
+    "subtitle": "Cztery sposoby na popłynięcie w morze, z tym, co zawiera każda z nich",
+    "labels": {
+      "duration": "Czas trwania",
+      "capacity": "Miejsca",
+      "boarding": "Embarkacja",
+      "includes": "Zawiera",
+      "book": "Rezerwuj",
+      "from": "Od"
+    },
+    "items": [
+      {
+        "id": "party-11",
+        "title": "Ruta Party Boat (do 11 osób)",
+        "description": "Prywatny statek, tylko dla Twojej grupy. Trzy godziny po kalach południowej Costa Brava ze stopem na kąpiel, nurkowanie z rurką i paddle board.",
+        "duration": "3 h",
+        "capacity": "Do 11 osób",
+        "boarding": "Blanes, Lloret de Mar i Tossa de Mar",
+        "price": "350 €",
+        "priceNote": "od, na grupę",
+        "includes": [
+          "Aperytif na pokładzie (chips, oliwki, tortilla, fuet, owoce)",
+          "Szampan",
+          "5 consumcji na osobę: piwo, sangria, napoje gazowane i woda",
+          "Nurkowanie z rurką i paddle board",
+          "Muzyka na pokładzie"
+        ]
+      },
+      {
+        "id": "party-25",
+        "title": "Ruta Party Boat (13 do 24 osób)",
+        "description": "Ten sam kurs na Party Boat o pojemności 25 miejsc, wyłącznie dla Twojej grupy i załogi.",
+        "duration": "3 h",
+        "capacity": "25 miejsc (grupa + załoga)",
+        "boarding": "Blanes, Lloret de Mar i Tossa de Mar",
+        "price": "",
+        "priceNote": "zapytaj zgodnie z datą i grupą",
+        "includes": [
+          "Standardowy aperytif na pokładzie",
+          "5 consumcji na osobę: piwo, woda, napoje gazowane i szampan",
+          "Nurkowanie z rurką i paddle board",
+          "Twoja muzyka przez bluetooth, MP3, pendrive lub iPhone; jeśli nie, Spotify na pokładzie"
+        ]
+      },
+      {
+        "id": "catamaran-party",
+        "title": "Catamaran Party Costa Brava",
+        "description": "Cztery godziny na pokładzie katamaranu ze cumowaniem w zatoce, zabawki pneumatyczne, wodny trampolin i DJ. Wspólna wyjazd z innymi grupami.",
+        "duration": "4 h",
+        "capacity": "Minimum 5 · pojemność 146",
+        "boarding": "Lloret de Mar, Fenals i Blanes",
+        "price": "45 €",
+        "priceNote": "od osoby",
+        "includes": [
+          "Grill na pokładzie z sałatkami makaronowymi i ryżowymi",
+          "Napoje: sangria, piwo, napoje gazowane i mineralna woda",
+          "Bloki pływające, zabawki pneumatyczne i wodny trampolin",
+          "Nurkowanie z rurką",
+          "Solarium na pokładzie dziobowym i prysznic wodą słodką"
+        ]
+      },
+      {
+        "id": "full-weekend",
+        "title": "Full Weekend Party",
+        "description": "Ruta del Contrabando w sobotę i nocleg na cały weekend: apartament blisko plaży, prywatny dom lub schronisko.",
+        "duration": "Weekend",
+        "capacity": "Do 12 osób (zapytaj o do 24)",
+        "boarding": "Cala Canyelles, między Lloret a Tossa",
+        "price": "1.250 €",
+        "priceNote": "na grupę",
+        "includes": [
+          "Ruta del Contrabando trwająca 3 h z aperytifem, napojami, piwem i szampanem",
+          "Nurkowanie z rurką",
+          "Nocleg z ogrodem, prywatną basenem, grillem i tarasami",
+          "Szampan powitalny w piątek wieczorem"
+        ]
+      }
+    ],
+    "weekendNote": "Pakiet weekendowy zarządza Valua Travel SL (GC 002685). Dom znajduje się między Lloret de Mar a Tossa de Mar, 3 km od Cala Canyelles, potrzebny jest samochód lub własny transport."
+  },
+  "route": {
+    "title": "Szlak Kontrabandy",
+    "subtitle": "Trzy godziny wybrzeża, jaskinie i zatoka do kąpieli",
+    "intro": "To najpopularniejsza wycieczka z Party Boat. Płyniemy wzdłuż skał, wchodzimy na dno jaskini w Tossa de Mar i kotwimy na jednej z południowych zatok Costa Brava.",
+    "stopsLabel": "Postoje",
+    "stops": [
+      "Cala Giverola",
+      "Cala Bona",
+      "Cala Futadera",
+      "Jaskinia Napoleona",
+      "Zamek Tossa",
+      "Jaskinie Kontrabandy"
+    ],
+    "anchorTitle": "Kotwienie i kąpiel",
+    "anchorText": "Wyłączamy silnik na zatocze, udostępniamy deskę paddle surf i serwujemy przekąski oraz szampan na pokładzie",
+    "note": "Platja d'Aro i Sant Feliu de Guíxols można sprawdzić w zależności od grupy i daty."
+  },
+  "activities": {
+    "title": "Aktywności wodne",
+    "subtitle": "Cala Canyelles, Fenals, Tossa de Mar i Blanes",
+    "labels": {
+      "capacity": "Miejsca",
+      "price": "Cena",
+      "adrenaline": "Adrenalina",
+      "book": "Rezerwuj"
+    },
+    "adrenaline": {
+      "low": "Niska",
+      "medium": "Średnia",
+      "high": "Wysoka"
+    },
+    "items": [
+      {
+        "id": "banana",
+        "title": "Ski-bus (banana boat)",
+        "description": "Hafniarka „kiełbasa” holowana przez łódkę o mocy 250 KM na plaży w Lloret, ze spadkiem wywołanym przez kapitana.",
+        "capacity": "Maksymalnie 12",
+        "price": "20 €",
+        "adrenaline": "low"
+      },
+      {
+        "id": "flyfish",
+        "title": "Fly-Fish",
+        "description": "Hafniarka platforma unosząca się pod wpływem wiatru holowana przez łódkę i osiągająca wysokość lata.",
+        "capacity": "Maksymalnie 6",
+        "price": "25 €",
+        "adrenaline": "high"
+      },
+      {
+        "id": "slyder",
+        "title": "Slyder-Rafting",
+        "description": "Gigantyczna mata holowana: uczestnicy leżą i trzymają się za uchwyty, podczas gdy łódka wykonuje zakręty i skoki.",
+        "capacity": "Maksymalnie 6",
+        "price": "20 €",
+        "adrenaline": "medium"
+      },
+      {
+        "id": "parasailing",
+        "title": "Parasailing",
+        "description": "Lot na paralotni holowany przez potężną łódkę, z widokami na zatokę w Lloret.",
+        "capacity": "Sprawdź",
+        "price": "",
+        "adrenaline": "medium"
+      }
+    ]
+  },
+  "facts": {
+    "heading": "Co warto wiedzieć przed rezerwacją",
+    "label1": "Sezon",
+    "value1": "1 kwietnia – 31 października",
+    "label2": "Embarques",
+    "value2": "Blanes · Lloret · Fenals · Tossa",
+    "label3": "Prywatna despedida",
+    "value3": "Party Boat, tylko Twój zespół",
+    "label4": "Napoje",
+    "value4": "5 drinków · nieograniczona woda"
+  },
+  "faq": {
+    "title": "Często zadawane pytania",
+    "subtitle": "Odpowiedzi oparte na warunkach opublikowanych przez operatora",
+    "items": [
+      {
+        "q": "Kiedy można wypłynąć?",
+        "a": "Sezon trwa od 1 kwietnia do 30 października."
+      },
+      {
+        "q": "Skąd wypływa statek?",
+        "a": "Typowe embarcation to Blanes, Lloret de Mar, Fenals i Tossa de Mar. Platja d'Aro i Sant Feliu de Guíxols konsultujemy w zależności od grupy. Pakiet weekendowy wypływa z Cala Canyelles."
+      },
+      {
+        "q": "Czy wycieczka jest prywatna?",
+        "a": "Ruta Party Boat jest wyłączna dla Twojej grupy. Katamaran Party jest współdzielony: spotkasz inne grupy pożegnalne a bordo."
+      },
+      {
+        "q": "Czy mogę zabrać własną muzykę?",
+        "a": "Na Party Boat tak: bluetooth, MP3, pendrive lub iPhone. Jeśli nie niesie niczego, jest Spotify a bordo. Na katamaranie muzykę odtwarza DJ."
+      },
+      {
+        "q": "Czy jest opcja wegetariańska lub wegańska?",
+        "a": "Na wycieczkach katamaranowych jest alternatywa wegetariańska i wegańska, o ile powiadomimy z co najmniej 2 dni wcześniej."
+      },
+      {
+        "q": "Ile drinków wliczone jest w cenę?",
+        "a": "Pięć consumacji na osobę (piwo, sangria, napoje gazowane) i nieograniczona woda na katamaranie. To pozwala na to przepisy miejskie: bar libre jest zabroniony."
+      },
+      {
+        "q": "Jak się rezerwować i płacić?",
+        "a": "Online kartą przez silnik rezerwacyjny, a w przypadku grup przez telefon lub WhatsApp. Biuro w Lloret de Mar przyjmuje od 10:30 do 13:00 i od 16:30 do 20:00 od poniedziałku do soboty; WhatsApp działa 24 h."
+      }
+    ]
+  },
+  "booking": {
+    "title": "Rezerwacje",
+    "subtitle": "Dostępność w czasie rzeczywistym lub bezpośredni kontakt z biurem",
+    "onlineTitle": "Rezerwacja online",
+    "onlineText": "Silnik rezerwacyjny operatora zmienia się na FareHarbor. Do czasu połączenia napisz na WhatsApp, a my potwierdzimy dostępność i cenę na dzień.",
+    "onlinePending": "Rezerwacja online w przygotowaniu",
+    "whatsappCta": "Napisz na WhatsApp",
+    "phoneCta": "Zadzwoń",
+    "emailCta": "Wyślij email",
+    "hours": "Biuro Lloret de Mar: 10:30–13:00 i 16:30–20:00, od poniedziałku do soboty. WhatsApp 24 h."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Bluesail Costa Brava SL",
+    "address": "Esplanada del port s/n, 17300 Blanes (Girona)",
+    "phoneLabel": "Telefon",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "socialLabel": "Media społecznościowe"
+  },
+  "assistant": {
+    "title": "Asystent Bluesail",
+    "open": "Zapytaj asystenta",
+    "close": "Zamknij asystenta",
+    "placeholder": "Wpisz swoje pytanie…",
+    "send": "Wyślij",
+    "thinking": "Sprawdzam…",
+    "agentName": "Nuria",
+    "agentRole": "Zespół Bluesail",
+    "statusOnline": "Online · odpowiadamy na miejscu",
+    "statusOffline": "Poza godzinami pracy · przygotowujemy Twoją prośbę",
+    "typing": "pisanie…",
+    "read": "Przeczytane",
+    "sent": "Wyśłane",
+    "quickReplies": "Szybkie odpowiedzi",
+    "talkHuman": "Porozmawiaj z osobą",
+    "offlineNotice": "Obecnie jesteśmy poza godzinami biura. Podaję dane publikowane i przygotowuję Twoją prośbę dla zespołu.",
+    "noAnswer": "Nie mam potwierdzonego tego danych. Zatwierdzę to zespół.",
+    "voiceOn": "Czytaj na głos",
+    "voiceOff": "Wycisz głos",
+    "voiceUnavailable": "Ten przeglądarka nie ma dobrej głosu w Twoim języku, więc będę pisać.",
+    "voiceNoMicrosoft": "Głosy systemowe są niskiej jakości na tym urządzeniu; odrzucono ich użycie.",
+    "retry": "Spróbuj ponownie",
+    "deviceOffline": "Brak połączenia. Sprawdź sieć i spróbuj ponownie.",
+    "summaryIntro": "Cześć, przychodzę z asystenta strony.",
+    "welcome": "Cześć. Mogę pomóc w pakietach, cenach, embarcacjach i sezonie. Co chcesz wiedzieć?",
+    "handoff": "Napisz na WhatsApp",
+    "error": "Nie mogłem odpowiedzieć teraz. Zespół obsługuje przez WhatsApp.",
+    "disclaimer": "Odpowiedzi oparte na opublikowanych danych operatora. Aby zamówić rezerwację, porozmawiaj z zespołem.",
+    "onRequest": "do sprawdzenia",
+    "fallback": "Nie mam potwierdzonego tego danych. Napiszcie na WhatsApp, a potwierdzicie.",
+    "suggestions": [
+      "Ile kosztuje Catamaran Party?",
+      "Są 20 osób, jaki paket się nadaje?",
+      "Skąd wypływa statek?",
+      "Co w cenie zawiera?"
+    ],
+    "answers": {
+      "greeting": "Hola. Soy el asistente de Bluesail Costa Brava. Te puedo ayudar con packs, precios, embarques y temporada. Si me dices cuántas personas sois, te digo qué encaja.",
+      "prices": "Estos son los packs publicados:\n{packs}\n{season}. Dime cuántas personas sois y te digo cuál encaja mejor.",
+      "group": "Para {people} personas encaja el pack «{fits}». {season}. Para confirmar plazas y precio del día, el equipo lo cierra por WhatsApp: {whatsapp}.",
+      "season": "La temporada va del 1 de abril al 30 de octubre. Para una fecha concreta, el equipo confirma disponibilidad por WhatsApp: {whatsapp}.",
+      "boarding": "Embarques habituales: {boarding}. El pack de fin de semana sale de Cala Canyelles, entre Lloret y Tossa. Cualquier duda, {whatsapp}.",
+      "duration": "Las salidas van de 3 horas (Ruta Party Boat) a 4 horas (Catamaran Party); el fin de semana incluye la salida y el alojamiento. ¿Te interesa una duración concreta?",
+      "includes": "Todas las salidas incluyen bebidas y aperitivo o barbacoa según el pack. Hay alternativa vegana y vegetariana en el catamarán avisando con 2 días. Dime qué pack te interesa y te detallo lo que entra.",
+      "private": "La Ruta Party Boat es privada, solo para tu grupo. El Catamaran Party es compartido con otros grupos de despedida. ¿Cuál prefieres?",
+      "capacity": "La Party Boat admite hasta 25 plazas y el Catamaran Party tiene aforo de 146 con un mínimo de 5. El pack de fin de semana es hasta 12 personas (consultar 24).",
+      "music": "En la Party Boat puedes conectar tu música por bluetooth, MP3, pendrive o iPhone; si no llevas, hay Spotify a bordo. En el catamarán la música la pone el DJ.",
+      "booking": "Se reserva online con el motor de reservas o por WhatsApp {whatsapp}. La oficina de Lloret atiende de 10:30 a 13:00 y de 16:30 a 20:00, de lunes a sábado.",
+      "cancel": "Las condiciones de cancelación y de mal tiempo las confirma el equipo antes de reservar: {whatsapp} o {phone}.",
+      "accessible": "Para accesibilidad conviene confirmarlo con el equipo antes de reservar: {whatsapp} o {phone}.",
+      "human": "Te atiende una persona en {whatsapp}, en el {phone} o en {email}."
+    }
+  },
+  "footer": {
+    "legal": "Oświadczenie prawne",
+    "privacy": "Polityka prywatności",
+    "cookies": "Polityka cookies",
+    "madeWith": "Strona statyczna bez ciasteczek stron trzecich ani trackerów.",
+    "copyright": "© 2027 Bluesail Costa Brava SL · CIF B-55098347 · Rejestr Handlowy w Gironie"
+  }
+}

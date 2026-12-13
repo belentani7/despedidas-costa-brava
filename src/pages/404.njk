@@ -1,0 +1,33 @@
+---
+layout: base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: languages
+  size: 1
+  alias: lang
+permalink: "/{{ lang }}/404.html"
+---
+{% set t = locales[lang] %}
+
+<section class="section" aria-labelledby="not-found-title">
+  <div class="container" style="max-width: 620px; text-align: center;">
+    <h1 id="not-found-title" class="section-title">
+      {% if lang == 'ca' %}Pàgina no trobada{% elif lang == 'de' %}Seite nicht gefunden{% elif lang == 'en' %}Page not found{% else %}Página no encontrada{% endif %}
+    </h1>
+    <p class="lead">
+      {% if lang == 'ca' %}
+      La pàgina que busques no existeix o s'ha mogut. Torna a l'inici per veure els packs.
+      {% elif lang == 'de' %}
+      Die gesuchte Seite existiert nicht oder wurde verschoben. Zurück zur Startseite mit allen Paketen.
+      {% elif lang == 'en' %}
+      The page you are looking for does not exist or has moved. Go back to the start to see the packages.
+      {% else %}
+      La página que buscas no existe o se ha movido. Vuelve al inicio para ver los packs.
+      {% endif %}
+    </p>
+    <div class="booking-actions" style="justify-content: center;">
+      <a href="/{{ lang }}/" class="btn btn-primary">{{ 'Tornar' if lang == 'ca' else ('Zurück' if lang == 'de' else ('Back' if lang == 'en' else 'Volver')) }}</a>
+      <a href="https://wa.me/{{ t.site.whatsapp | replace('+', '') | replace(' ', '') }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">{{ t.booking.whatsappCta }}</a>
+    </div>
+  </div>
+</section>
