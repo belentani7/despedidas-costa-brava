@@ -1,5 +1,8 @@
 # Despedidas Costa Brava
 
+> **BlueSails Fleet OS:** [https://bluesails-phone.vercel.app](https://bluesails-phone.vercel.app) — menú de todas las webs de la flota · **Web:** https://despedidas-costa-brava.vercel.app · **Repositorio:** belentani7/despedidas-costa-brava · © 2026 Todos los derechos reservados (UNLICENSED, sin licencia libre)
+
+
 Sitio estático multiidioma de **Bluesail Costa Brava SL** para
 `despedidascostabrava.com`: packs de despedida en barco, la Ruta del Contrabando y
 actividades acuáticas en Blanes, Lloret de Mar y Tossa de Mar.
