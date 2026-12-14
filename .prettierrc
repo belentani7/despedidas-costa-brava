@@ -1,0 +1,55 @@
+{
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "semi": true,
+  "printWidth": 100,
+  "bracketSpacing": true,
+  "arrowParens": "avoid",
+  "endOfLine": "lf",
+  "proseWrap": "preserve",
+  "htmlWhitespaceSensitivity": "css",
+  "vueIndentScriptAndStyle": true,
+  "plugins": ["prettier-plugin-organize-imports"],
+  "ignorePatterns": [
+    "node_modules/",
+    "dist/",
+    "build/",
+    "vendor/",
+    "public/assets/",
+    "*.bak",
+    "*.backup",
+    "*.log",
+    "_RECOVERED_VARIANTS/**",
+    ".genesis/**",
+    ".impeccable/**",
+    ".eslintrc.js",
+    ".eslintrc.json",
+    "playwright.config.ts",
+    "vite.config.ts",
+    "vitest.config.ts"
+  ],
+  "overrides": [
+    {
+      "files": "*.md",
+      "options": {
+        "printWidth": 120,
+        "proseWrap": "always"
+      }
+    },
+    {
+      "files": ["*.glsl", "*.vert", "*.frag", "*.vs", "*.fs", "*.wgsl"],
+      "options": {
+        "parser": "babel",
+        "printWidth": 120
+      }
+    },
+    {
+      "files": "*.py",
+      "options": {
+        "parser": "python",
+        "tabWidth": 4
+      }
+    }
+  ]
+}

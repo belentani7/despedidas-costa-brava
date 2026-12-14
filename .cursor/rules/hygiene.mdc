@@ -1,0 +1,494 @@
+---
+description: Reglas de higiene obligatorias para todos los repositorios BELENTANI/NOIACORE/PVC-U
+alwaysApply: true
+---
+
+# Reglas de Higiene de Repositorio (BELENTANI/NOIACORE/PVC-U)
+
+## Principios Fundamentales
+
+1. **Offline-First**: Sin CDN externos salvo estrictamente necesario. Vendorizar dependencias.
+2. **Zero Secrets**: Nunca commitear `.env`, claves, secretos, `*.pem`, `id_rsa*`. Solo variables de entorno de usuario.
+3. **Calidad Forzada**: Ruff + Pyright (Python), ESLint + Prettier + TypeScript strict (TS/JS).
+4. **MCP Native**: Servidores MCP estándar para capacidades (filesystem, database, audio, graphics, webgl, agent, memory, knowledge, analytics).
+5. **Content-Addressable**: SHA-256 para deduplicación de assets pesados.
+6. **Performance Budgets**: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1, WebGL <100 draw calls, <150k triángulos.
+
+---
+
+## Reglas por Lenguaje
+
+### Python (uv + Ruff + Pyright)
+
+```python
+# pyproject.toml OBLIGATORIO
+[project]
+name = "despedidas-costa-brava"
+version = "0.1.0"
+description = "Proyecto BELENTANI: despedidas-costa-brava"
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.5.0",
+    "pyright>=1.1.300",
+    "mcp>=2.3.0",
+    "fastapi>=0.109.0",
+    "pydantic>=2.6.0",
+    "duckdb>=1.0.0",
+    "lancedb>=0.8.0",
+    "polars>=1.0.0",
+    "pyarrow>=15.0.0",
+    "librosa>=0.10.0",
+    "soundfile>=0.12.0",
+    "pyloudnorm>=0.1.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+lint.select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "PTH", "T20", "PERF", "LOG", "TRY", "NPY", "PD", "RSE", "SIM", "TID", "ARG", "ERA", "PL", "TRY", "ASYNC"]
+lint.ignore = []
+format.quote-style = "single"
+format.indent-style = "space"
+
+[tool.pyright]
+reportMissingTypeStubs = true
+reportUnknownMemberType = true
+reportUnknownParameterType = true
+reportUnknownVariableType = true
+reportUnknownLambdaType = true
+reportUnknownArgumentType = true
+reportGeneralTypeIssues = true
+typeCheckingMode = "strict"
+pythonVersion = "3.12"
+```
+
+**Reglas:**
+- `uv sync` para instalar, `uv run` para ejecutar
+- `uv add package` para añadir deps (actualiza `uv.lock`)
+- `ruff check . --fix` antes de commit
+- `pyright` sin errores antes de commit
+- Type hints obligatorios en funciones públicas
+- No `any` sin `# type: ignore[reason]` justificado
+- Lazy imports (`lazy import heavy_module`) en CLIs/entrypoints
+
+### TypeScript/JavaScript (pnpm + ESLint + Prettier + tsc)
+
+```json
+// package.json scripts obligatorios
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --ext ts,tsx --max-warnings 0",
+    "lint:fix": "eslint . --ext ts,tsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css,scss,html}\"",
+    "check:format": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css,scss,html}\"",
+    "test": "vitest run",
+    "test:ui": "vitest --ui"
+  }
+}
+```
+
+```json
+// tsconfig.json base obligatorio
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "include": ["src", "vite.config.ts"],
+  "exclude": ["node_modules", "dist", "build"]
+}
+```
+
+**Reglas:**
+- `pnpm install` para instalar
+- `pnpm typecheck` sin errores antes de commit
+- `pnpm lint` sin warnings antes de commit
+- `pnpm check:format` antes de commit
+- ESM only (`"type": "module"` en package.json)
+- No `any` sin `// @ts-expect-error` justificado
+- Imports relativos con `@/` alias
+- Three.js desde `three` (vendorizado en `vendor/` para offline-first)
+
+### WebGL / Three.js (Estándar de Rendimiento)
+
+```typescript
+// Estructura obligatoria para experiencias WebGL
+import * as THREE from 'three';
+import { WebGPURenderer } from 'three/webgpu'; // r187+
+
+// Renderer con fallback automático
+const renderer = (await THREE.WebGPURenderer.createAsync()) ?? new THREE.WebGLRenderer({
+  antialias: true,
+  powerPreference: 'high-performance',
+  preserveDrawingBuffer: false,
+});
+
+// Texturas KTX2 obligatorias para assets > 512px
+import { KTX2Loader } from 'three/addons/loaders/KTX2Loader.js';
+const ktx2Loader = new KTX2Loader();
+ktx2Loader.setTranscoderPath('/vendor/basis/');
+ktx2Loader.detectGPU(renderer);
+
+// Geometría GLB + Meshopt/Draco
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+GLTFLoader.registerMeshoptDecoder(MeshoptDecoder);
+
+// InstancedMesh para > 1000 objetos idénticos
+const mesh = new THREE.InstancedBufferGeometry();
+// ... buffer attributes con .setUsage(THREE.DynamicDrawUsage) si cambian
+```
+
+**Reglas:**
+- Three.js r187+ obligatorio
+- WebGPURenderer con fallback WebGL2
+- KTX2 (BasisU ETC1S/UASTC) para texturas > 512px
+- GLB comprimido con Meshopt (preferido) o Draco
+- InstancedMesh / BatchedMesh para draw calls < 100
+- Frustum culling + `frustumCulled = false` solo si bounding box confiable
+- Shaders GLSL ES 3.00 (`#version 300 es`) / WGSL
+- UBO (`layout(std140)`) para uniforms de frame
+- Zero allocations en loop de render (pre-alloc Float32Array, InterleavedBuffer)
+
+### Audio (Web Audio API + Python Pipeline)
+
+```typescript
+// AudioWorklet obligatorio para DSP en hilo de audio
+// audio-worklet.ts
+class AudioProcessor extends AudioWorkletProcessor {
+  static parameterDescriptors = [];
+  process(inputs, outputs, parameters) {
+    const input = inputs[0];
+    const output = outputs[0];
+    const channel = input[0];
+    if (!channel) return true;
+    // FFT, análisis, procesamiento en 128 samples (2.67ms @48kHz)
+    // Usar SharedArrayBuffer + Atomics para pasar a main thread
+    return true;
+  }
+}
+registerProcessor('audio-processor', AudioProcessor);
+```
+
+```python
+# Pipeline Python estándar (ffmpeg + librosa + pyloudnorm)
+import subprocess
+import librosa
+import soundfile as sf
+import pyloudnorm as pyln
+
+def master_to_web(input_wav: str, output_opus: str):
+    """Master WAV 48k/24b → Opus 96kbps @ -14 LUFS"""
+    subprocess.run([
+        'ffmpeg', '-y', '-i', input_wav,
+        '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json',
+        '-c:a', 'libopus', '-b:a', '96k',
+        output_opus
+    ], check=True)
+
+def stem_to_ml(input_wav: str, output_wav: str):
+    """Stem → mono 16kHz para ML (Whisper/CLAP)"""
+    subprocess.run([
+        'ffmpeg', '-y', '-i', input_wav,
+        '-ac', '1', '-ar', '16000',
+        output_wav
+    ], check=True)
+
+def archive_flac(input_wav: str, output_flac: str):
+    """Archivo lossless FLAC -8"""
+    subprocess.run([
+        'ffmpeg', '-y', '-i', input_wav,
+        '-c:a', 'flac', '-compression_level', '8',
+        output_flac
+    ], check=True)
+```
+
+**Reglas:**
+- Master: WAV 48kHz/24-bit estéreo → Opus 96kbps (web) / FLAC -8 (archivo)
+- Loudness: `-14 LUFS` integrado, True Peak `< -1 dBTP` (Spotify standard)
+- ML: mono 16kHz (Whisper/CLAP)
+- Web Audio: AudioWorklet (no ScriptProcessorNode), 128 samples quantum
+- SharedArrayBuffer + Atomics para zero-copy audio→main thread
+- Spatial: PannerNode HRTF / SOFA para binaural
+
+### MCP Server (Python SDK v2.3.0)
+
+```python
+# server.py — Plantilla estándar MCP Server
+from mcp.server import MCPServer
+import duckdb
+import pyarrow as pa
+import pyarrow.ipc as ipc
+
+mcp = MCPServer("despedidas-costa-brava-mcp")
+
+# Conexión DuckDB (analítica) + SQLite (estado) + LanceDB (vectores)
+duckdb_con = duckdb.connect("despedidas-costa-brava.duckdb", read_only=False)
+duckdb_con.execute("INSTALL httpfs; LOAD httpfs;")  # S3/MinIO directo
+
+# Cache de streams Arrow en memoria compartida
+ARROW_STREAMS: dict[str, bytes] = {}
+
+@mcp.tool()
+def query_data(sql_filter: str, limit: int = 100000) -> dict:
+    """Consulta analítica en Parquet/DuckDB → Arrow IPC binario"""
+    query = f"""
+        SELECT * FROM read_parquet('s3://belentani-assets/despedidas-costa-brava//*.parquet')
+        WHERE {sql_filter}
+        LIMIT {int(limit)}
+    """
+    arrow_table = duckdb_con.execute(query).fetch_arrow_table()
+
+    sink = pa.BufferOutputStream()
+    with ipc.new_stream(sink, arrow_table.schema) as writer:
+        writer.write_table(arrow_table)
+
+    stream_id = f"stream_{hash(sql_filter) & 0xFFFFFFFF:08x}"
+    ARROW_STREAMS[stream_id] = sink.getvalue().to_pybytes()
+
+    return {
+        "rows": arrow_table.num_rows,
+        "byte_size": len(ARROW_STREAMS[stream_id]),
+        "arrow_resource_uri": f"arrow://streams/{stream_id}",
+        "webgl_stride_bytes": 24,  # ajustar según schema
+    }
+
+@mcp.resource("arrow://streams/{stream_id}")
+def get_arrow_stream(stream_id: str) -> bytes:
+    """Entrega payload binario Arrow IPC puro"""
+    return ARROW_STREAMS[stream_id]
+
+if __name__ == "__main__":
+    mcp.run(transport="stdio")  # o "streamable-http"
+```
+
+**Reglas:**
+- `MCPServer` (no `FastMCP` - deprecated en v2)
+- `mcp-types` para tipos compartidos
+- DuckDB para analítica, SQLite para estado, LanceDB/Qdrant para vectores
+- Arrow IPC zero-copy para payloads > 10k rows (nunca JSON para Big Data)
+- `stdio` para local, `streamable-http` para remoto
+- `_meta: { protocolVersion: "2026-07-28" }` en requests
+- Denylist de operaciones destructivas (DROP, ALTER SYSTEM, etc.)
+
+---
+
+## Archivos Obligatorios en Raíz
+
+| Archivo | Descripción |
+|---------|-------------|
+| `AGENTS.md` | Instrucciones para agentes (esta plantilla personalizada) |
+| `hygiene.yml` | Configuración de higiene (esta plantilla personalizada) |
+| `.gitleaks.toml` | Detección secretos (esta plantilla) |
+| `.cursor/rules/hygiene.mdc` | Reglas Cursor (este archivo) |
+| `README.md` | Documentación principal |
+| `LICENSE` | MIT |
+| `CHANGELOG.md` | Keep a Changelog format |
+| `pyproject.toml` / `package.json` | Config de proyecto |
+| `uv.lock` / `pnpm-lock.yaml` | Lockfiles |
+| `.gitignore` | Estándar (ver abajo) |
+| `.editorconfig` | Estándar (ver abajo) |
+
+---
+
+## .gitignore Estándar
+
+```
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+.env.local
+uv.lock  # NO ignorar - commitear
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.env
+.env.local
+pnpm-lock.yaml  # NO ignorar - commitear
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (gitleaks los detecta, pero ignorar por seguridad)
+*.pem
+*.key
+id_rsa*
+*.env*
+secrets/
+
+# Data/Big Data
+*.parquet
+*.arrow
+*.lance/
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+data/
+*.tar.zst
+*.tar.gz
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache
+```
+
+---
+
+## .editorconfig Estándar
+
+```
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+[*.py]
+indent_size = 4
+
+[*.{md,txt}]
+trim_trailing_whitespace = false
+
+[Makefile]
+indent_style = tab
+
+[*.{json,yaml,yml,toml}]
+indent_size = 2
+```
+
+---
+
+## CI/CD Mínimo (GitHub Actions)
+
+```yaml
+# .github/workflows/ci.yml
+name: CI
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - run: uv sync --all-extras
+      - run: uv run ruff check .
+      - run: uv run pyright
+      - run: uv run pytest --cov --cov-fail-under=80
+  typescript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v2
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - run: pnpm check:format
+      - run: pnpm test --run
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gitleaks/gitleaks-action@v2
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - run: uv sync
+      - run: uv run pip-audit
+```
+
+---
+
+## Métricas de Éxito (Definition of Done)
+
+| Métrica | Target |
+|---------|--------|
+| `gitleaks detect` | 0 findings |
+| `ruff check` | 0 errors, 0 warnings |
+| `pyright` | 0 errors |
+| `pnpm typecheck` | 0 errors |
+| `pnpm lint` | 0 warnings |
+| `pytest --cov` | ≥ 80% coverage |
+| `vitest --coverage` | ≥ 80% coverage |
+| LCP | ≤ 2500 ms |
+| INP | ≤ 200 ms |
+| CLS | ≤ 0.1 |
+| WebGL draw calls | < 100 |
+| WebGL triangles | < 150,000 |
+| Bundle initial JS | < 400 KB gzip |
+| MCP server startup | < 500 ms |
+| Arrow IPC parse (JS) | < 2 ms / 1M rows |
+
+---
+
+## Referencias Rápidas
+
+- **Python**: `uv` docs, `ruff` rules, `pyright` config, `mcp` SDK v2
+- **TypeScript**: `typescript` handbook, `eslint` rules, `prettier` options
+- **WebGL**: `three.js` r187 migration, `WebGPU` specs, `KTX2` transcoder
+- **Audio**: `Web Audio API` AudioWorklet, `ffmpeg` filters, `loudnorm`
+- **Data**: `DuckDB` httpfs, `Parquet` spec, `Arrow` IPC, `Zarr` v3
+- **MCP**: spec 2026-07-28, Python SDK v2.3.0, `streamable-http` transport
+
+---
+
+*Esta regla se aplica a TODOS los repositorios del ecosistema BELENTANI/NOIACORE/PVC-U. Personalizar `despedidas-costa-brava`, `Proyecto BELENTANI: despedidas-costa-brava`, `belentani-assets`, `despedidas-costa-brava/` en cada repo.*

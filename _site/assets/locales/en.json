@@ -1,0 +1,319 @@
+{
+  "site": {
+    "name": "Costa Brava Stag Parties",
+    "tagline": "Blanes · Lloret de Mar · Tossa de Mar",
+    "description": "Hen and stag parties by boat on the Costa Brava. Private Party Boat route, Catamaran Party, full weekend with accommodation and water activities. Bluesail Costa Brava SL.",
+    "url": "https://despedidascostabrava.com/en/",
+    "phone": "+34 972 108 647",
+    "phoneAlt": "+34 644 022 889",
+    "whatsapp": "+34 657 852 904",
+    "email": "info@bluesailcostabrava.com",
+    "legalName": "Bluesail Costa Brava SL",
+    "cif": "B-55098347",
+    "address": "Esplanada del port s/n, 17300 Blanes (Girona)",
+    "season": "Season from 1 April to 30 October",
+    "languages": {
+      "es": "Español",
+      "ca": "Català",
+      "en": "English",
+      "fr": "Français",
+      "de": "Deutsch",
+      "nl": "Nederlands",
+      "it": "Italiano",
+      "pt": "Português",
+      "pl": "Polski",
+      "ru": "Русский",
+      "sv": "Svenska"
+    }
+  },
+  "nav": {
+    "packs": "Packages",
+    "route": "The route",
+    "activities": "Activities",
+    "weekend": "Weekend",
+    "faq": "Questions",
+    "contact": "Contact",
+    "cta": "Book"
+  },
+  "hero": {
+    "eyebrow": "Bluesail Costa Brava",
+    "title": "Hen and stag parties by boat on the Costa Brava",
+    "subtitle": "Private boat, catamaran with DJ and the coves of Tossa, sailing from Blanes and Lloret de Mar. Prices published, no surprises.",
+    "cta": "See packages and prices",
+    "ctaAlt": "The Smuggling Route",
+    "scrollHint": "Scroll for the packages"
+  },
+  "packs": {
+    "title": "Party packages",
+    "subtitle": "Four ways to get out on the water, with what each one includes",
+    "labels": {
+      "duration": "Duration",
+      "capacity": "Capacity",
+      "boarding": "Boarding",
+      "includes": "Included",
+      "book": "Book",
+      "from": "From"
+    },
+    "items": [
+      {
+        "id": "party-11",
+        "title": "Party Boat route (up to 11 people)",
+        "description": "Private boat, your group only. Three hours along the southern coves of the Costa Brava with a swimming stop, snorkelling and a paddle surf board.",
+        "duration": "3 h",
+        "capacity": "Up to 11 people",
+        "boarding": "Blanes, Lloret de Mar and Tossa de Mar",
+        "price": "350 €",
+        "priceNote": "from, per group",
+        "includes": [
+          "Snacks on board (crisps, olives, tortilla, cured sausage, fruit)",
+          "Glasses of cava",
+          "5 drinks per person: beer, sangria, soft drinks and water",
+          "Snorkelling and paddle surf board",
+          "Music on board"
+        ]
+      },
+      {
+        "id": "party-25",
+        "title": "Party Boat route (13 to 24 people)",
+        "description": "The same route on the 25-seat Party Boat, exclusive to your group and the crew.",
+        "duration": "3 h",
+        "capacity": "25 seats (group + crew)",
+        "boarding": "Blanes, Lloret de Mar and Tossa de Mar",
+        "price": "",
+        "priceNote": "on request, depending on date and group",
+        "includes": [
+          "Standard snacks on board",
+          "5 drinks per person: beer, water, soft drinks and cava",
+          "Snorkelling and paddle surf board",
+          "Your own music via bluetooth, MP3, USB drive or iPhone; otherwise Spotify on board"
+        ]
+      },
+      {
+        "id": "catamaran-party",
+        "title": "Catamaran Party Costa Brava",
+        "description": "Four hours on board the catamaran with anchoring in a cove, inflatable toys, a water trampoline and a DJ. Shared departure with other groups.",
+        "duration": "4 h",
+        "capacity": "Minimum 5 · capacity 146",
+        "boarding": "Lloret de Mar, Fenals and Blanes",
+        "price": "45 €",
+        "priceNote": "per person",
+        "includes": [
+          "Barbecue on board with pasta and rice salads",
+          "Drinks: sangria, beer, soft drinks and mineral water",
+          "Floating blocks, inflatables and water trampoline",
+          "Snorkelling",
+          "Bow sundeck and fresh water shower"
+        ]
+      },
+      {
+        "id": "full-weekend",
+        "title": "Full Weekend Party",
+        "description": "The Smuggling Route on Saturday plus accommodation for the whole weekend: an apartment near the beach, a private house or a hostel.",
+        "duration": "Whole weekend",
+        "capacity": "Up to 12 people (ask about up to 24)",
+        "boarding": "Cala Canyelles, between Lloret and Tossa",
+        "price": "1,250 €",
+        "priceNote": "per group",
+        "includes": [
+          "3 h Smuggling Route with snacks, soft drinks, beer and cava",
+          "Snorkelling",
+          "Accommodation with garden, private pool, barbecue and terraces",
+          "Welcome glass of cava on Friday night"
+        ]
+      }
+    ],
+    "weekendNote": "The weekend package is managed by Valua Travel SL (GC 002685). The house sits between Lloret de Mar and Tossa de Mar, 3 km from Cala Canyelles, and you need your own car or transport."
+  },
+  "route": {
+    "title": "The Smuggling Route",
+    "subtitle": "Three hours of coastline, caves and a cove to swim in",
+    "intro": "This is the Party Boat's flagship trip. We hug the cliffs, go right to the back of the Tossa de Mar caves and anchor in one of the southern coves of the Costa Brava.",
+    "stopsLabel": "Stops",
+    "stops": [
+      "Cala Giverola",
+      "Cala Bona",
+      "Cala Futadera",
+      "Napoleon's Cave",
+      "Tossa Castle",
+      "Smuggling Caves"
+    ],
+    "anchorTitle": "Anchoring and swimming",
+    "anchorText": "We stop the engine in a cove, hand you a paddle surf board and serve snacks and glasses of cava on board.",
+    "note": "Platja d'Aro and Sant Feliu de Guíxols can be arranged depending on group and date."
+  },
+  "activities": {
+    "title": "Water activities",
+    "subtitle": "Cala Canyelles, Fenals, Tossa de Mar and Blanes",
+    "labels": {
+      "capacity": "Capacity",
+      "price": "Price",
+      "adrenaline": "Adrenaline",
+      "book": "Book"
+    },
+    "adrenaline": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "items": [
+      {
+        "id": "banana",
+        "title": "Ski-bus (banana boat)",
+        "description": "The inflatable “sausage” towed by a 250 hp speedboat along Lloret beach, with a final spill set up by the skipper.",
+        "capacity": "Maximum 12",
+        "price": "20 €",
+        "adrenaline": "low"
+      },
+      {
+        "id": "flyfish",
+        "title": "Fly-Fish",
+        "description": "An inflatable platform that lifts with the wind while being towed and can actually fly.",
+        "capacity": "Maximum 6",
+        "price": "25 €",
+        "adrenaline": "high"
+      },
+      {
+        "id": "slyder",
+        "title": "Slyder rafting",
+        "description": "A giant towed mattress: riders lie flat holding the handles while the speedboat carves turns and jumps.",
+        "capacity": "Maximum 6",
+        "price": "20 €",
+        "adrenaline": "medium"
+      },
+      {
+        "id": "parasailing",
+        "title": "Parasailing",
+        "description": "A parachute flight towed by a powerful speedboat, with views over the bay of Lloret.",
+        "capacity": "On request",
+        "price": "",
+        "adrenaline": "medium"
+      }
+    ]
+  },
+  "facts": {
+    "heading": "What you need to know before booking",
+    "label1": "Season",
+    "value1": "1 April – 30 October",
+    "label2": "Boarding",
+    "value2": "Blanes · Lloret · Fenals · Tossa",
+    "label3": "Private party",
+    "value3": "Party Boat, your group only",
+    "label4": "Drinks",
+    "value4": "5 drinks · unlimited water"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Answers taken from the conditions published by the operator",
+    "items": [
+      {
+        "q": "When can we sail?",
+        "a": "The season runs from 1 April to 30 October."
+      },
+      {
+        "q": "Where does the boat leave from?",
+        "a": "The usual boarding points are Blanes, Lloret de Mar, Fenals and Tossa de Mar. Platja d'Aro and Sant Feliu de Guíxols are on request depending on the group. The weekend package boards at Cala Canyelles."
+      },
+      {
+        "q": "Is the trip private?",
+        "a": "The Party Boat route is exclusive to your group. The Catamaran Party is shared: you will be on board with other party groups."
+      },
+      {
+        "q": "Can we bring our own music?",
+        "a": "On the Party Boat, yes: bluetooth, MP3, USB drive or iPhone. If you bring nothing, there is Spotify on board. On the catamaran the DJ runs the music."
+      },
+      {
+        "q": "Is there a vegan or vegetarian option?",
+        "a": "Catamaran departures offer a vegan and vegetarian alternative if you let us know at least 2 days in advance."
+      },
+      {
+        "q": "How many drinks are included?",
+        "a": "Five drinks per person (beer, sangria, soft drinks) and unlimited water on the catamaran. That is what the local bylaw allows: open bar is not permitted."
+      },
+      {
+        "q": "How do we book and pay?",
+        "a": "Online by card through the booking engine, and for groups by phone or WhatsApp. The Lloret de Mar office is open 10:30–13:00 and 16:30–20:00, Monday to Saturday; WhatsApp is available 24 h."
+      }
+    ]
+  },
+  "booking": {
+    "title": "Booking",
+    "subtitle": "Live availability or a direct conversation with the office",
+    "onlineTitle": "Book online",
+    "onlineText": "The operator is moving its booking engine to FareHarbor. Until it is connected, message us on WhatsApp and we will confirm seats and the price for your date.",
+    "onlinePending": "Online booking coming soon",
+    "whatsappCta": "Message on WhatsApp",
+    "phoneCta": "Call",
+    "emailCta": "Send email",
+    "hours": "Lloret de Mar office: 10:30–13:00 and 16:30–20:00, Monday to Saturday. WhatsApp 24 h."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Bluesail Costa Brava SL",
+    "address": "Esplanada del port s/n, 17300 Blanes (Girona)",
+    "phoneLabel": "Phone",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "socialLabel": "Social"
+  },
+  "footer": {
+    "legal": "Legal notice",
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "madeWith": "Static site with no third-party cookies or trackers.",
+    "copyright": "© 2027 Bluesail Costa Brava SL · VAT B-55098347 · Girona Commercial Registry"
+  },
+  "assistant": {
+    "title": "Bluesail Assistant",
+    "open": "Ask the assistant",
+    "close": "Close assistant",
+    "placeholder": "Type your question…",
+    "send": "Send",
+    "thinking": "Consulting…",
+    "agentName": "Nuria",
+    "agentRole": "Bluesail Team",
+    "statusOnline": "Online · we reply instantly",
+    "statusOffline": "Outside office hours · we prepare your query",
+    "typing": "writing…",
+    "read": "Read",
+    "sent": "Sent",
+    "quickReplies": "Quick replies",
+    "talkHuman": "Talk to a person",
+    "offlineNotice": "We are currently outside office hours. I give you the published data and prepare your query for the team.",
+    "noAnswer": "I don't have that confirmed. The team will close it.",
+    "voiceOn": "Read aloud",
+    "voiceOff": "Mute voice",
+    "voiceUnavailable": "This browser doesn't have a good voice in your language, so I'll stick to writing.",
+    "voiceNoMicrosoft": "System voices are low quality on this device; use has been discarded.",
+    "retry": "Retry",
+    "deviceOffline": "Offline. Check your network and I'll try again.",
+    "summaryIntro": "Hi, I'm from the website assistant.",
+    "welcome": "Hi. I can help you with packs, prices, boardings and season. What do you want to know?",
+    "handoff": "Write via WhatsApp",
+    "error": "I couldn't answer right now. The team handles you via WhatsApp.",
+    "disclaimer": "Answers with the operator's published data. To close a reservation, talk to the team.",
+    "onRequest": "to query",
+    "fallback": "I don't have that confirmed. Write us on WhatsApp and they'll confirm it.",
+    "suggestions": [
+      "How much does the Catamaran Party cost?",
+      "We are 20 people, what pack fits us?",
+      "Where does the boat depart from?",
+      "What does the price include?"
+    ],
+    "answers": {
+      "greeting": "Hi. I'm the Bluesail Costa Brava assistant. I can help you with packs, prices, boardings and season. If you tell me how many people you are, I'll tell you what fits.",
+      "prices": "These are the published packs:\n{packs}\n{season}. Tell me how many people you are and I'll tell you which one fits best.",
+      "group": "For {people} people the «{fits}» pack fits. {season}. To confirm places and price for the day, the team closes it via WhatsApp: {whatsapp}.",
+      "season": "The season runs from April 1st to October 30th. For a specific date, the team confirms availability via WhatsApp: {whatsapp}.",
+      "boarding": "Usual boardings: {boarding}. The weekend pack departs from Cala Canyelles, between Lloret and Tossa. Any doubt, {whatsapp}.",
+      "duration": "Trips range from 3 hours (Route Party Boat) to 4 hours (Catamaran Party); the weekend includes departure and accommodation. Do you interest a specific duration?",
+      "includes": "All trips include drinks and snack or barbecue depending on the pack. There is a vegan and vegetarian alternative on the catamaran if notified 2 days in advance. Tell me which pack you're interested in and I'll detail what's included.",
+      "private": "The Route Party Boat is private, only for your group. The Catamaran Party is shared with other farewell groups. Which do you prefer?",
+      "capacity": "The Party Boat admits up to 25 places and the Catamaran Party has a capacity of 146 with a minimum of 5. The weekend pack is up to 12 people (inquire 24).",
+      "music": "On the Party Boat you can connect your music via bluetooth, MP3, pendrive or iPhone; if you don't bring any, there's Spotify on board. On the catamaran the music is played by the DJ.",
+      "booking": "Online reservation with the booking engine or via WhatsApp {whatsapp}. The Lloret office is open from 10:30 to 13:00 and from 16:30 to 20:00, Monday to Saturday.",
+      "cancel": "Cancellation and bad weather conditions are confirmed by the team before booking: {whatsapp} or {phone}.",
+      "accessible": "For accessibility it's advisable to confirm with the team before booking: {whatsapp} or {phone}.",
+      "human": "A person handles you on {whatsapp}, at {phone} or at {email}."
+    }
+  }
+}

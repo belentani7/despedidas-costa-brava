@@ -1,50 +1,136 @@
-# Dependencies
-node_modules/
+# .gitignore — Estándar BELENTANI/NOIACORE
+# Copiar a la raíz de cada repositorio
 
-# Build output
-_site/
-dist/
-build/
-
-# Environment
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
 .env
 .env.local
-.env.*.local
+.env.*
+*.pem
+*.key
+id_rsa*
+secrets/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+uv.lock  # NO ignorar - commitear
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
+# ── Node.js ─────────────────────────────────────────────────────────────
+node_modules/
+dist/
+build/
+.next/
+.env
+.env.local
+.env.*
+pnpm-lock.yaml  # NO ignorar - commitear
+yarn.lock  # NO ignorar - commitear
+package-lock.json  # NO ignorar - commitear
 *.log
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.vercel
+.netlify
+.turbo
 
-# Testing
-coverage/
-.nyc_output/
+# ── IDE / Editor ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# Cache
+# ── OS ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Secrets (gitleaks los detecta, pero ignorar por seguridad) ──────────
+*.pem
+*.key
+id_rsa*
+*.env*
+secrets/
+*.crt
+*.p12
+*.pfx
+*.jks
+
+# ── Data / Big Data ─────────────────────────────────────────────────────
+*.parquet
+*.arrow
+*.feather
+*.lance/
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+data/
+*.tar.zst
+*.tar.gz
+*.tar.xz
+webdataset/
+bronze/
+silver/
+gold/
+
+# ── Logs ────────────────────────────────────────────────────────────────
+*.log
+logs/
+*.out
+*.err
+
+# ── Cache ───────────────────────────────────────────────────────────────
+.cache/
+*.cache
 .eslintcache
 .stylelintcache
-.node-cache/
+.tsbuildinfo
 
-# Temporary
-tmp/
-temp/
+# ── Testing ─────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+visual-tests/
+
+# ── Build Output ────────────────────────────────────────────────────────
+dist/
+build/
+*.min.js
+*.min.css
+*.map
+
+# ── Vendor / Offline-first ──────────────────────────────────────────────
+vendor/
+public/assets/
+public/vendor/
+
+# ── Misc ────────────────────────────────────────────────────────────────
+*.bak
+*.backup
 *.tmp
-.vercel
-# === Higiene NOIACORE (2026-12-13) ===
-*.bak-*
-*.backup-*
-.env
-.env.*
-!.env.example
-!.env.sample
+*.temp
+*.orig
+*.rej

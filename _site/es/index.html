@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  <meta name="description" content="Despedidas de soltero y soltera en barco en la Costa Brava. Ruta Party Boat privada, Catamaran Party, fin de semana con alojamiento y actividades acuáticas. Bluesail Costa Brava SL.">
+  <meta name="theme-color" content="#0a0713">
+  <link rel="canonical" href="https://despedidascostabrava.com/es/">
+  
+  <link rel="alternate" hreflang="es" href="https://despedidascostabrava.com/es/">
+  
+  <link rel="alternate" hreflang="ca" href="https://despedidascostabrava.com/ca/">
+  
+  <link rel="alternate" hreflang="en" href="https://despedidascostabrava.com/en/">
+  
+  <link rel="alternate" hreflang="fr" href="https://despedidascostabrava.com/fr/">
+  
+  <link rel="alternate" hreflang="de" href="https://despedidascostabrava.com/de/">
+  
+  <link rel="alternate" hreflang="nl" href="https://despedidascostabrava.com/nl/">
+  
+  <link rel="alternate" hreflang="it" href="https://despedidascostabrava.com/it/">
+  
+  <link rel="alternate" hreflang="pt" href="https://despedidascostabrava.com/pt/">
+  
+  <link rel="alternate" hreflang="pl" href="https://despedidascostabrava.com/pl/">
+  
+  <link rel="alternate" hreflang="ru" href="https://despedidascostabrava.com/ru/">
+  
+  <link rel="alternate" hreflang="sv" href="https://despedidascostabrava.com/sv/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://despedidascostabrava.com/es/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Despedidas Costa Brava · Blanes · Lloret de Mar · Tossa de Mar">
+  <meta property="og:description" content="Despedidas de soltero y soltera en barco en la Costa Brava. Ruta Party Boat privada, Catamaran Party, fin de semana con alojamiento y actividades acuáticas. Bluesail Costa Brava SL.">
+  <meta property="og:url" content="https://despedidascostabrava.com/es/">
+  <meta property="og:locale" content="es">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Despedidas Costa Brava · Blanes · Lloret de Mar · Tossa de Mar">
+  <meta name="twitter:description" content="Despedidas de soltero y soltera en barco en la Costa Brava. Ruta Party Boat privada, Catamaran Party, fin de semana con alojamiento y actividades acuáticas. Bluesail Costa Brava SL.">
+
+  <title>Despedidas Costa Brava · Blanes · Lloret de Mar · Tossa de Mar</title>
+
+  <link rel="preconnect" href="https://wa.me" crossorigin>
+  <link rel="preload" href="/assets/css/tokens.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/base.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="/assets/css/widgets.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="/assets/css/tokens.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/widgets.css">
+  </noscript>
+
+  <style>/* ==========================================================================
+   Despedidas Costa Brava — Design Tokens
+   Identidad nocturna: noche mediterránea, ámbar de fiesta, coral de puerto.
+   Todos los contrastes están calculados sobre --color-paper y --color-panel.
+   ========================================================================== */
+
+:root {
+  /* Color — Brand
+     accent es color de TEXTO e interfaz: 9,8:1 sobre paper.
+     on-accent es el texto que se apoya sobre un relleno de acento. */
+  --color-brand-deep: #0a0713;
+  --color-brand-accent: #f0b429;
+  --color-brand-accent-hover: #ffc95c;
+  --color-brand-accent-light: #2a1f16;
+  --color-on-accent: #14100a;
+  --color-field: #1b1229;
+
+  /* Hero art — mundo nocturno sobre el mar */
+  --hero-sky-top: #120a20;
+  --hero-sky-bottom: #3a1f3d;
+  --hero-sea-top: #1b3b52;
+  --hero-sea-bottom: #06121c;
+  --hero-sun: #ffe6b0;
+  --hero-land: #070410;
+
+  /* Fondo del bloque destacado antes de cargar */
+  --stage-sky-top: #140d21;
+  --stage-sky-mid: #2a1b3a;
+  --stage-sky-bottom: #3d2745;
+
+  /* Color — Neutral */
+  --color-paper: #0a0713;
+  --color-panel: #140d21;
+  --color-ink: #f6efe6;
+  --color-muted: #b6a8bd;
+  --color-line: #2e2340;
+  --color-white: #fff;
+
+  /* Color — Semantic */
+  --color-success: #6ee7a8;
+  --color-success-bg: #10251a;
+  --color-warning: #fbbf24;
+  --color-warning-bg: #2f2408;
+  --color-error: #ff9b9b;
+  --color-error-bg: #33121b;
+  --color-focus: #ffb347;
+
+  /* Typography */
+  --font-sans: system-ui, -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+  --font-serif: georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, sfmono-regular, "SF Mono", menlo, consolas, monospace;
+  --font-size-fluid-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --font-size-fluid-sm: clamp(0.875rem, 0.825rem + 0.25vw, 1rem);
+  --font-size-fluid-base: clamp(1rem, 0.925rem + 0.375vw, 1.125rem);
+  --font-size-fluid-lg: clamp(1.125rem, 1.025rem + 0.5vw, 1.25rem);
+  --font-size-fluid-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --font-size-fluid-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --font-size-fluid-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --font-size-fluid-4xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --line-height-tight: 1.04;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Container */
+  --container-max: 1200px;
+  --container-padding: 0.92;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 40%);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 46%), 0 2px 4px -2px rgb(0 0 0 / 40%);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 46%), 0 4px 6px -4px rgb(0 0 0 / 40%);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 50%), 0 8px 10px -6px rgb(0 0 0 / 44%);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 500;
+  --z-toast: 600;
+
+  /* Motion */
+  --motion-reduce: 0.01ms;
+  color-scheme: dark;
+}
+
+/* Aclarado para pantallas muy luminosas y para quien pida más contraste */
+
+@media (prefers-contrast: more) {
+  :root {
+    --color-muted: #d8ccdd;
+    --color-line: #4a3a5e;
+    --color-brand-accent: #ffc95c;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: var(--motion-reduce);
+    --transition-base: var(--motion-reduce);
+    --transition-slow: var(--motion-reduce);
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--motion-reduce) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--motion-reduce) !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristAttraction","name":"Despedidas Costa Brava","description":"Despedidas de soltero y soltera en barco en la Costa Brava. Ruta Party Boat privada, Catamaran Party, fin de semana con alojamiento y actividades acuáticas. Bluesail Costa Brava SL.","url":"https://despedidascostabrava.com/es/","telephone":"+34 972 108 647","email":"info@bluesailcostabrava.com","address":{"@type":"PostalAddress","streetAddress":"Esplanada del port s/n","postalCode":"17300","addressLocality":"Blanes","addressRegion":"Catalunya","addressCountry":"ES"},"makesOffer":[{"@type":"Offer","name":"Ruta Party Boat (hasta 11 personas)","description":"Barco privado, sólo para tu grupo. Tres horas por las calas del sur de la Costa Brava con parada para bañarse, esnórquel y tabla de paddle surf.","price":"350","priceCurrency":"EUR","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Catamaran Party Costa Brava","description":"Cuatro horas a bordo del catamarán con fondeo en cala, juguetes hinchables, trampolín acuático y DJ. Salida compartida con otros grupos.","price":"45","priceCurrency":"EUR","availability":"https://schema.org/InStock"},{"@type":"Offer","name":"Full Weekend Party","description":"La Ruta del Contrabando el sábado y alojamiento para todo el fin de semana: apartamento cerca de la playa, casa privada o albergue.","price":"1.250","priceCurrency":"EUR","availability":"https://schema.org/InStock"}]}</script>
+
+  <noscript>
+    <style>.reveal{opacity:1 !important;transform:none !important}</style>
+  </noscript>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='17' fill='none' stroke='%23f0b429' stroke-width='2'/%3E%3Cpath d='M9 24h22c-3 5-8 7-11 7s-8-2-11-7Z' fill='%23f0b429'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='17' fill='none' stroke='%23f0b429' stroke-width='2'/%3E%3Cpath d='M9 24h22c-3 5-8 7-11 7s-8-2-11-7Z' fill='%23f0b429'/%3E%3C/svg%3E">
+</head>
+<body class="party">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="header" role="banner">
+  <div class="container nav">
+    <a href="/es/" class="brand" aria-label="Despedidas Costa Brava — Inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M9 24h22c-3 5-8 7-11 7s-8-2-11-7Z" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">
+        Despedidas Costa Brava
+        <small class="brand-subtitle">Blanes · Lloret de Mar · Tossa de Mar</small>
+      </span>
+    </a>
+
+    <nav id="navlinks" class="nav-links" aria-label="Packs">
+      <a href="#packs">Packs</a>
+      <a href="#ruta">La ruta</a>
+      <a href="#actividades">Actividades</a>
+      <a href="#faq">Preguntas</a>
+      <a href="#reservas">Contacto</a>
+    </nav>
+
+    <label class="visually-hidden" for="language">Idioma</label>
+    <select id="language" class="lang-select" autocomplete="off">
+      
+      <option value="/es/index.html" selected>Español</option>
+      
+      <option value="/ca/index.html" >Català</option>
+      
+      <option value="/en/index.html" >English</option>
+      
+      <option value="/fr/index.html" >Français</option>
+      
+      <option value="/de/index.html" >Deutsch</option>
+      
+      <option value="/nl/index.html" >Nederlands</option>
+      
+      <option value="/it/index.html" >Italiano</option>
+      
+      <option value="/pt/index.html" >Português</option>
+      
+      <option value="/pl/index.html" >Polski</option>
+      
+      <option value="/ru/index.html" >Русский</option>
+      
+      <option value="/sv/index.html" >Svenska</option>
+      
+    </select>
+
+    <button class="mobile-toggle" id="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menú">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+
+    <a href="#reservas" class="btn btn-primary">Reservar</a>
+  </div>
+</header>
+
+
+  <main id="main" tabindex="-1">
+    
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="hero-art" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="nightsky" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sky-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sky-bottom)"/>
+      </linearGradient>
+      <linearGradient id="nightsea" x2="0" y2="1">
+        <stop offset="0" style="stop-color: var(--hero-sea-top)"/>
+        <stop offset="1" style="stop-color: var(--hero-sea-bottom)"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="url(#nightsky)"/>
+    <circle cx="930" cy="170" r="72" style="fill: var(--hero-sun)" opacity=".9"/>
+    <g style="fill: var(--hero-land)" opacity=".92">
+      <path d="M0 540 L120 470 240 520 360 462 470 540Z"/>
+      <path d="M760 545 L890 480 1010 528 1120 492 1200 540 V560 H760Z"/>
+    </g>
+    <path d="M0 560 Q300 500 600 560 T1200 560 V800 H0Z" fill="url(#nightsea)"/>
+    <path d="M0 606 Q300 552 600 606 T1200 606" style="fill: var(--hero-sea-top)" opacity=".55"/>
+    <g style="fill: var(--hero-land)" opacity=".85">
+      <path d="M470 566 L740 566 716 592 494 592Z"/>
+      <path d="M604 566 V470 l-4 0 0 96Z"/>
+      <path d="M606 476 L706 560 606 560Z"/>
+    </g>
+  </svg>
+
+  <div class="container hero-content">
+    <span class="section-label">Bluesail Costa Brava</span>
+    <h1 id="hero-title" class="hero-title">Despedidas en barco en la Costa Brava</h1>
+    <p class="hero-subtitle lead">Barco privado, catamarán con DJ y calas de Tossa desde Blanes y Lloret de Mar. Precios publicados, sin sorpresas.</p>
+    <div class="hero-actions">
+      <a href="#packs" class="btn btn-primary btn-lg">Ver packs y precios</a>
+      <a href="#ruta" class="btn btn-outline btn-lg">La Ruta del Contrabando</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>Desliza para ver los packs</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M19 12l-7 7-7-7"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Packs -->
+<section id="packs" class="section" aria-labelledby="packs-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Temporada del 1 de abril al 30 de octubre</span>
+      <h2 id="packs-title" class="section-title">Packs de despedida</h2>
+      <p class="section-lede">Cuatro formas de salir al mar, con lo que incluye cada una</p>
+    </header>
+
+    <div class="grid grid-2">
+      
+      <article class="card pack-card reveal">
+        <div class="card-body">
+          <div class="pack-head">
+            <h3 class="card-title">Ruta Party Boat (hasta 11 personas)</h3>
+            
+            <p class="pack-price"><span class="pack-price-value">350 €</span><span class="pack-price-note">desde, por grupo</span></p>
+            
+          </div>
+
+          <p class="card-text">Barco privado, sólo para tu grupo. Tres horas por las calas del sur de la Costa Brava con parada para bañarse, esnórquel y tabla de paddle surf.</p>
+
+          <dl class="pack-meta">
+            <div><dt>Duración</dt><dd>3 h</dd></div>
+            <div><dt>Plazas</dt><dd>Hasta 11 personas</dd></div>
+            <div><dt>Embarque</dt><dd>Blanes, Lloret de Mar y Tossa de Mar</dd></div>
+          </dl>
+
+          <p class="pack-includes-title">Incluye</p>
+          <ul class="pack-includes">
+            
+            <li>Aperitivo a bordo (chips, aceitunas, tortilla, fuet, fruta)</li>
+            
+            <li>Copas de cava</li>
+            
+            <li>5 consumiciones por persona: cerveza, sangría, refrescos y agua</li>
+            
+            <li>Esnórquel y tabla de paddle surf</li>
+            
+            <li>Música a bordo</li>
+            
+          </ul>
+        </div>
+        <div class="card-body pack-actions">
+          <a href="#reservas" class="btn btn-primary" data-book-item="party-11">Reservar</a>
+        </div>
+      </article>
+      
+      <article class="card pack-card reveal">
+        <div class="card-body">
+          <div class="pack-head">
+            <h3 class="card-title">Ruta Party Boat (13 a 24 personas)</h3>
+            
+            <p class="pack-price"><span class="pack-price-note">consultar según fecha y grupo</span></p>
+            
+          </div>
+
+          <p class="card-text">El mismo recorrido en la Party Boat de 25 plazas, en exclusiva para tu grupo y la tripulación.</p>
+
+          <dl class="pack-meta">
+            <div><dt>Duración</dt><dd>3 h</dd></div>
+            <div><dt>Plazas</dt><dd>25 plazas (grupo + tripulación)</dd></div>
+            <div><dt>Embarque</dt><dd>Blanes, Lloret de Mar y Tossa de Mar</dd></div>
+          </dl>
+
+          <p class="pack-includes-title">Incluye</p>
+          <ul class="pack-includes">
+            
+            <li>Aperitivo estándar a bordo</li>
+            
+            <li>5 consumiciones por persona: cerveza, agua, refrescos y cava</li>
+            
+            <li>Esnórquel y tabla de paddle surf</li>
+            
+            <li>Tu música por bluetooth, MP3, pendrive o iPhone; si no, Spotify a bordo</li>
+            
+          </ul>
+        </div>
+        <div class="card-body pack-actions">
+          <a href="#reservas" class="btn btn-primary" data-book-item="party-25">Reservar</a>
+        </div>
+      </article>
+      
+      <article class="card pack-card reveal">
+        <div class="card-body">
+          <div class="pack-head">
+            <h3 class="card-title">Catamaran Party Costa Brava</h3>
+            
+            <p class="pack-price"><span class="pack-price-value">45 €</span><span class="pack-price-note">por persona</span></p>
+            
+          </div>
+
+          <p class="card-text">Cuatro horas a bordo del catamarán con fondeo en cala, juguetes hinchables, trampolín acuático y DJ. Salida compartida con otros grupos.</p>
+
+          <dl class="pack-meta">
+            <div><dt>Duración</dt><dd>4 h</dd></div>
+            <div><dt>Plazas</dt><dd>Mínimo 5 · aforo 146</dd></div>
+            <div><dt>Embarque</dt><dd>Lloret de Mar, Fenals y Blanes</dd></div>
+          </dl>
+
+          <p class="pack-includes-title">Incluye</p>
+          <ul class="pack-includes">
+            
+            <li>Barbacoa a bordo con ensaladas de pasta y arroz</li>
+            
+            <li>Bebidas: sangría, cerveza, refrescos y agua mineral</li>
+            
+            <li>Floating blocks, hinchables y trampolín acuático</li>
+            
+            <li>Esnórquel</li>
+            
+            <li>Solárium en cubierta de proa y ducha de agua dulce</li>
+            
+          </ul>
+        </div>
+        <div class="card-body pack-actions">
+          <a href="#reservas" class="btn btn-primary" data-book-item="catamaran-party">Reservar</a>
+        </div>
+      </article>
+      
+      <article class="card pack-card reveal">
+        <div class="card-body">
+          <div class="pack-head">
+            <h3 class="card-title">Full Weekend Party</h3>
+            
+            <p class="pack-price"><span class="pack-price-value">1.250 €</span><span class="pack-price-note">por grupo</span></p>
+            
+          </div>
+
+          <p class="card-text">La Ruta del Contrabando el sábado y alojamiento para todo el fin de semana: apartamento cerca de la playa, casa privada o albergue.</p>
+
+          <dl class="pack-meta">
+            <div><dt>Duración</dt><dd>Fin de semana</dd></div>
+            <div><dt>Plazas</dt><dd>Hasta 12 personas (consultar hasta 24)</dd></div>
+            <div><dt>Embarque</dt><dd>Cala Canyelles, entre Lloret y Tossa</dd></div>
+          </dl>
+
+          <p class="pack-includes-title">Incluye</p>
+          <ul class="pack-includes">
+            
+            <li>Ruta del Contrabando de 3 h con aperitivo, refrescos, cerveza y cava</li>
+            
+            <li>Esnórquel</li>
+            
+            <li>Alojamiento con jardín, piscina privada, barbacoa y terrazas</li>
+            
+            <li>Copa de cava de bienvenida el viernes por la noche</li>
+            
+          </ul>
+        </div>
+        <div class="card-body pack-actions">
+          <a href="#reservas" class="btn btn-primary" data-book-item="full-weekend">Reservar</a>
+        </div>
+      </article>
+      
+    </div>
+
+    <p class="small pack-note">El pack de fin de semana lo gestiona Valua Travel SL (GC 002685). La casa está entre Lloret de Mar y Tossa de Mar, a 3 km de Cala Canyelles, y hace falta coche o transporte propio.</p>
+  </div>
+</section>
+
+<!-- La ruta -->
+<section id="ruta" class="section" style="background: var(--color-panel);" aria-labelledby="route-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Tres horas de litoral, cuevas y una cala para bañarse</span>
+      <h2 id="route-title" class="section-title">La Ruta del Contrabando</h2>
+      <p class="section-lede">Es la excursión estrella de la Party Boat. Navegamos pegados a la roca, entramos hasta el fondo de las cuevas de Tossa de Mar y fondeamos en una de las calas del sur de la Costa Brava.</p>
+    </header>
+
+    <div class="grid grid-2">
+      <div>
+        <h3 class="small">Paradas</h3>
+        <ol class="route-stops">
+          
+          <li>Cala Giverola</li>
+          
+          <li>Cala Bona</li>
+          
+          <li>Cala Futadera</li>
+          
+          <li>Cueva de Napoleón</li>
+          
+          <li>Castillo de Tossa</li>
+          
+          <li>Cuevas del Contrabando</li>
+          
+        </ol>
+      </div>
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">Fondeo y baño</h3>
+          <p class="card-text">Paramos el motor en una cala, ponemos a tu disposición una tabla de paddle surf y servimos el aperitivo y las copas de cava a bordo.</p>
+          <p class="small muted">Platja d&#39;Aro y Sant Feliu de Guíxols se pueden consultar según grupo y fecha.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Actividades acuáticas -->
+<section id="actividades" class="section" aria-labelledby="activities-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Cala Canyelles, Fenals, Tossa de Mar y Blanes</span>
+      <h2 id="activities-title" class="section-title">Actividades acuáticas</h2>
+    </header>
+
+    <div class="grid grid-4">
+      
+      <article class="card reveal">
+        <div class="card-body">
+          <h3 class="card-title">Ski-bus (banana boat)</h3>
+          <p class="card-text">La «salchicha» hinchable arrastrada por una lancha de 250 CV por la playa de Lloret, con caída final provocada por el patrón.</p>
+          <div class="card-meta">
+            <span class="card-meta-item">Plazas: Máximo 12</span>
+            <span class="card-meta-item">Adrenalina: Baja</span>
+          </div>
+          
+          <p class="badge badge-accent">20 €</p>
+          
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-body">
+          <h3 class="card-title">Fly-Fish</h3>
+          <p class="card-text">Plataforma hinchable que se levanta con el viento al ser remolcada y llega a volar.</p>
+          <div class="card-meta">
+            <span class="card-meta-item">Plazas: Máximo 6</span>
+            <span class="card-meta-item">Adrenalina: Alta</span>
+          </div>
+          
+          <p class="badge badge-accent">25 €</p>
+          
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-body">
+          <h3 class="card-title">Slyder-Ráfting</h3>
+          <p class="card-text">Colchoneta gigante remolcada: los participantes van estirados y agarrados a las asas mientras la lancha traza curvas y saltos.</p>
+          <div class="card-meta">
+            <span class="card-meta-item">Plazas: Máximo 6</span>
+            <span class="card-meta-item">Adrenalina: Media</span>
+          </div>
+          
+          <p class="badge badge-accent">20 €</p>
+          
+        </div>
+      </article>
+      
+      <article class="card reveal">
+        <div class="card-body">
+          <h3 class="card-title">Parasailing</h3>
+          <p class="card-text">Vuelo en paracaídas remolcado por una lancha potente, con vistas a la bahía de Lloret.</p>
+          <div class="card-meta">
+            <span class="card-meta-item">Plazas: Consultar</span>
+            <span class="card-meta-item">Adrenalina: Media</span>
+          </div>
+          
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Datos verificados -->
+<section id="datos" class="section" style="background: var(--color-panel);" aria-labelledby="facts-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="facts-title" class="section-title">Lo que hay que saber antes de reservar</h2>
+    </header>
+    <dl class="grid grid-4">
+      <div class="card"><div class="card-body"><dt class="small">Temporada</dt><dd class="card-title">1 de abril – 30 de octubre</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Embarques</dt><dd class="card-title">Blanes · Lloret · Fenals · Tossa</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Despedida privada</dt><dd class="card-title">Party Boat, sólo tu grupo</dd></div></div>
+      <div class="card"><div class="card-body"><dt class="small">Bebidas</dt><dd class="card-title">5 consumiciones · agua ilimitada</dd></div></div>
+    </dl>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="faq-title" class="section-title">Preguntas frecuentes</h2>
+      <p class="section-lede">Respuestas sacadas de las condiciones publicadas por el operador</p>
+    </header>
+
+    <div class="faq-list">
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Cuándo se puede salir?</summary>
+        <div class="faq-answer">
+          <p>La temporada va del 1 de abril al 30 de octubre.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Desde dónde sale el barco?</summary>
+        <div class="faq-answer">
+          <p>Los embarques habituales son Blanes, Lloret de Mar, Fenals y Tossa de Mar. Platja d&#39;Aro y Sant Feliu de Guíxols se consultan según grupo. El pack de fin de semana embarca en Cala Canyelles.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿La excursión es privada?</summary>
+        <div class="faq-answer">
+          <p>La Ruta Party Boat es exclusiva para tu grupo. El Catamaran Party es compartido: coincidirás con otros grupos de despedida a bordo.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Puedo llevar mi propia música?</summary>
+        <div class="faq-answer">
+          <p>En la Party Boat sí: bluetooth, MP3, pendrive o iPhone. Si no llevas nada, hay Spotify a bordo. En el catamarán la música la pone el DJ.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Hay opción vegana o vegetariana?</summary>
+        <div class="faq-answer">
+          <p>En las salidas de catamarán hay alternativa vegana y vegetariana avisando con un mínimo de 2 días de antelación.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Cuántas bebidas entran en el precio?</summary>
+        <div class="faq-answer">
+          <p>Cinco consumiciones por persona (cerveza, sangría, refrescos) y agua ilimitada en el catamarán. Es lo que permite la ordenanza municipal: la barra libre está prohibida.</p>
+        </div>
+      </details>
+      
+      <details class="faq-item reveal">
+        <summary class="faq-question">¿Cómo se reserva y se paga?</summary>
+        <div class="faq-answer">
+          <p>Online con tarjeta por el motor de reservas, y en el caso de grupos por teléfono o WhatsApp. La oficina de Lloret de Mar atiende de 10:30 a 13:00 y de 16:30 a 20:00 de lunes a sábado; el WhatsApp funciona 24 h.</p>
+        </div>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Reservas -->
+<section id="reservas" class="section" style="background: var(--color-panel);" aria-labelledby="booking-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 id="booking-title" class="section-title">Reservas</h2>
+      <p class="section-lede">Disponibilidad en tiempo real o trato directo con la oficina</p>
+    </header>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">Reserva online</h3>
+          <p class="card-text">El motor de reservas del operador se está cambiando a FareHarbor. Hasta que esté conectado, escríbenos por WhatsApp y te confirmamos plazas y precio del día.</p>
+          <p class="badge badge-primary">Reserva online en preparación</p>
+          <div class="booking-actions">
+            <a class="btn btn-primary" href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+34972108647">Llamar +34 972 108 647</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <h3 class="card-title">Contacto</h3>
+          <address style="font-style: normal;">
+            <strong>Bluesail Costa Brava SL</strong><br>
+            Esplanada del port s/n, 17300 Blanes (Girona)<br>
+            Teléfono: <a href="tel:+34972108647">+34 972 108 647</a><br>
+            WhatsApp: <a href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer">+34 657 852 904</a><br>
+            Email: <a href="mailto:info@bluesailcostabrava.com">info@bluesailcostabrava.com</a>
+          </address>
+          <p class="small muted">Oficina Lloret de Mar: 10:30–13:00 y 16:30–20:00, de lunes a sábado. WhatsApp 24 h.</p>
+          <div class="booking-actions">
+            <a class="btn btn-outline" href="mailto:info@bluesailcostabrava.com">Enviar email</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Asistente de IA -->
+<section class="assistant" data-assistant>
+  <button type="button" class="assistant-launch" data-assistant-open aria-expanded="false" aria-controls="assistant-panel">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.9 8.9 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/>
+    </svg>
+    <span>Preguntar al asistente</span>
+  </button>
+
+  <div class="assistant-panel" id="assistant-panel" role="dialog" aria-modal="true" aria-labelledby="assistant-title" hidden
+       data-endpoint="/api/ai.php"
+       data-tts-endpoint="/api/tts.php"
+       data-lang="es"
+       data-whatsapp="https://wa.me/34657852904">
+    <header class="assistant-head">
+      <span class="assistant-avatar" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 17h16c-2 3.4-4.7 5-8 5s-6-1.6-8-5Z"/>
+          <path d="M12 17V6"/>
+          <path d="M12 7.5 19 12h-7Z"/>
+        </svg>
+      </span>
+      <div class="assistant-identity">
+        <h2 id="assistant-title">Asistente Bluesail</h2>
+        <p class="assistant-presence"><span class="assistant-dot" aria-hidden="true"></span><span data-assistant-status>En línea · respondemos al momento</span></p>
+      </div>
+      <button type="button" class="assistant-icon" data-assistant-voice aria-pressed="false" aria-label="Leer en voz alta" title="Leer en voz alta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+          <path d="M17 8.5a5 5 0 0 1 0 7"/>
+          <path d="M20 6a9 9 0 0 1 0 12"/>
+        </svg>
+      </button>
+      <button type="button" class="assistant-icon" data-assistant-close aria-label="Cerrar asistente" title="Cerrar asistente">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="assistant-log" role="log" aria-live="polite" aria-relevant="additions" data-assistant-log></div>
+
+    <ul class="assistant-suggestions" data-assistant-suggestions aria-label="Respuestas rápidas"></ul>
+
+    <form class="assistant-form" data-assistant-form>
+      <label class="visually-hidden" for="assistant-input">Escribe tu pregunta…</label>
+      <input id="assistant-input" data-assistant-input type="text" maxlength="600" autocomplete="off" placeholder="Escribe tu pregunta…" required>
+      <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+
+    <p class="assistant-note">Respuestas con los datos publicados del operador. Para cerrar una reserva, habla con el equipo.</p>
+    <script type="application/json" data-assistant-labels>{
+  "title": "Asistente Bluesail",
+  "open": "Preguntar al asistente",
+  "close": "Cerrar asistente",
+  "placeholder": "Escribe tu pregunta…",
+  "send": "Enviar",
+  "thinking": "Consultando…",
+  "agentName": "Núria",
+  "agentRole": "Equipo Bluesail",
+  "statusOnline": "En línea · respondemos al momento",
+  "statusOffline": "Fuera de horario · dejamos tu consulta preparada",
+  "typing": "escribiendo…",
+  "read": "Leído",
+  "sent": "Enviado",
+  "quickReplies": "Respuestas rápidas",
+  "talkHuman": "Hablar con una persona",
+  "offlineNotice": "Ahora mismo estamos fuera del horario de oficina. Te doy los datos publicados y dejo tu consulta preparada para el equipo.",
+  "noAnswer": "Ese dato no lo tengo confirmado. Lo cierra el equipo.",
+  "voiceOn": "Leer en voz alta",
+  "voiceOff": "Silenciar voz",
+  "voiceUnavailable": "Este navegador no tiene una voz buena en tu idioma, así que sigo por escrito.",
+  "voiceNoMicrosoft": "Las voces del sistema son de baja calidad en este equipo; se ha descartado su uso.",
+  "retry": "Reintentar",
+  "deviceOffline": "Sin conexión. Revisa tu red y vuelvo a intentarlo.",
+  "summaryIntro": "Hola, vengo del asistente de la web.",
+  "welcome": "Hola. Puedo ayudarte con packs, precios, embarques y temporada. ¿Qué quieres saber?",
+  "handoff": "Escribir por WhatsApp",
+  "error": "No he podido responder ahora mismo. Te atiende el equipo por WhatsApp.",
+  "disclaimer": "Respuestas con los datos publicados del operador. Para cerrar una reserva, habla con el equipo.",
+  "onRequest": "a consultar",
+  "fallback": "No tengo ese dato confirmado. Escríbenos por WhatsApp y te lo confirman.",
+  "suggestions": [
+    "¿Cuánto cuesta el Catamaran Party?",
+    "Somos 20 personas, ¿qué pack nos encaja?",
+    "¿Desde dónde sale el barco?",
+    "¿Qué incluye el precio?"
+  ],
+  "answers": {
+    "greeting": "Hola. Soy el asistente de Bluesail Costa Brava. Te puedo ayudar con packs, precios, embarques y temporada. Si me dices cuántas personas sois, te digo qué encaja.",
+    "prices": "Estos son los packs publicados:\n{packs}\n{season}. Dime cuántas personas sois y te digo cuál encaja mejor.",
+    "group": "Para {people} personas encaja el pack «{fits}». {season}. Para confirmar plazas y precio del día, el equipo lo cierra por WhatsApp: {whatsapp}.",
+    "season": "La temporada va del 1 de abril al 30 de octubre. Para una fecha concreta, el equipo confirma disponibilidad por WhatsApp: {whatsapp}.",
+    "boarding": "Embarques habituales: {boarding}. El pack de fin de semana sale de Cala Canyelles, entre Lloret y Tossa. Cualquier duda, {whatsapp}.",
+    "duration": "Las salidas van de 3 horas (Ruta Party Boat) a 4 horas (Catamaran Party); el fin de semana incluye la salida y el alojamiento. ¿Te interesa una duración concreta?",
+    "includes": "Todas las salidas incluyen bebidas y aperitivo o barbacoa según el pack. Hay alternativa vegana y vegetariana en el catamarán avisando con 2 días. Dime qué pack te interesa y te detallo lo que entra.",
+    "private": "La Ruta Party Boat es privada, solo para tu grupo. El Catamaran Party es compartido con otros grupos de despedida. ¿Cuál prefieres?",
+    "capacity": "La Party Boat admite hasta 25 plazas y el Catamaran Party tiene aforo de 146 con un mínimo de 5. El pack de fin de semana es hasta 12 personas (consultar 24).",
+    "music": "En la Party Boat puedes conectar tu música por bluetooth, MP3, pendrive o iPhone; si no llevas, hay Spotify a bordo. En el catamarán la música la pone el DJ.",
+    "booking": "Se reserva online con el motor de reservas o por WhatsApp {whatsapp}. La oficina de Lloret atiende de 10:30 a 13:00 y de 16:30 a 20:00, de lunes a sábado.",
+    "cancel": "Las condiciones de cancelación y de mal tiempo las confirma el equipo antes de reservar: {whatsapp} o {phone}.",
+    "accessible": "Para accesibilidad conviene confirmarlo con el equipo antes de reservar: {whatsapp} o {phone}.",
+    "human": "Te atiende una persona en {whatsapp}, en el {phone} o en {email}."
+  }
+}</script>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+  <div class="container footer-content">
+    <div>
+      <p class="footer-brand">Bluesail Costa Brava SL</p>
+      <address style="font-style: normal;">
+        Esplanada del port s/n, 17300 Blanes (Girona)<br>
+        <a href="tel:+34972108647">+34 972 108 647</a> ·
+        <a href="tel:+34644022889">+34 644 022 889</a><br>
+        <a href="https://wa.me/34657852904" target="_blank" rel="noopener noreferrer">WhatsApp +34 657 852 904</a><br>
+        <a href="mailto:info@bluesailcostabrava.com">info@bluesailcostabrava.com</a>
+      </address>
+    </div>
+
+    <nav class="footer-links" aria-label="Aviso legal">
+      <a href="#reservas">Reservas</a>
+      <a href="#faq">Preguntas</a>
+      <a href="https://www.instagram.com/bluesail_costabravasl" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/BlueSailCostaBrava" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+
+    <div>
+      <p class="footer-made">Sitio estático sin cookies de terceros ni rastreadores.</p>
+      <p class="footer-copyright">© 2027 Bluesail Costa Brava SL · CIF B-55098347 · Registre Mercantil de Girona</p>
+    </div>
+  </div>
+</footer>
+
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
