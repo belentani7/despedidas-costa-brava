@@ -67,3 +67,7 @@ haber plugins que actualizar.
 Todo precio y condición sale de las webs publicadas del operador
 (`catamaran-costabrava.com`, `despedidascostabrava.com`). Lo que el operador no
 publica aparece como «consultar»; no se rellena a ojo. Ver `CLIENTE-LLUIS.md`.
+
+## Licencia
+
+Todos los derechos reservados © 2026 Pedro Belentani. No se concede ninguna licencia de código abierto: copiar, modificar, distribuir o usar comercialmente esta obra requiere permiso previo por escrito, salvo lo exigido por ley. Los componentes de terceros conservan sus licencias y las licencias concedidas anteriormente no se ven afectadas. Ver `LICENSE`.
