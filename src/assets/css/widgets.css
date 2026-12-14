@@ -574,3 +574,19 @@
     opacity: 0.7;
   }
 }
+
+
+/* Assistant: intrinsic sizing, safe areas and explicit hidden state */
+.assistant-panel[hidden] { display: none; }
+.assistant-panel { box-sizing: border-box; min-inline-size: 0; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto auto auto; }
+.assistant-panel > * { min-inline-size: 0; box-sizing: border-box; }
+.assistant-msg, .assistant-chip, .assistant-note { overflow-wrap: anywhere; }
+.assistant-icon { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .assistant { left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); max-width: none; width: auto; }
+  .assistant-panel { width: 100%; max-height: 78dvh; }
+  .assistant-head, .assistant-form { gap: 6px; padding-inline: 8px; }
+  .assistant-icon { min-width: 40px; min-height: 44px; }
+  .assistant-form input { font-size: 16px; }
+  .assistant-launch, .assistant-form button { min-height: 44px; }
+}

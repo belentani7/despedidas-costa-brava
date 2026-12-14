@@ -1313,3 +1313,26 @@ small {
     .btn { transition-duration: 0.01ms !important; }
   }
 }
+
+
+/* BLUESAILS refined interface 2026-12-14 */
+:where(h1,h2,h3){text-wrap:balance}
+:where(p,li){overflow-wrap:break-word}
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid #219c9e;outline-offset:4px}
+:where(button,a,input,select,textarea){-webkit-tap-highlight-color:rgba(35,160,161,.18)}
+:where(img,video){max-inline-size:100%}
+:where(input,textarea,select){max-inline-size:100%}
+:where(button,a){touch-action:manipulation}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  :where(.btn,.button,.cta,.card,.experience-card){transition:transform .2s ease,box-shadow .2s ease}
+  :where(.btn,.button,.cta,.experience-card):hover{transform:translateY(-2px)}
+}
+@media (max-width:600px){
+  :where(.btn,.button,.cta){min-block-size:44px}
+  :where(input:not([type=checkbox]):not([type=radio]),select,textarea){font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  :where(.btn,.button,.cta,.card,.experience-card){transition:none!important;animation:none!important}
+}
+@media(forced-colors:active){:where(a,button):focus-visible{outline-color:Highlight}}
