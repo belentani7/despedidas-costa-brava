@@ -1291,3 +1291,25 @@ small {
     transform: none !important;
   }
 }
+
+
+/* Fleet OS 3 / visual foundation — preserve each edition's original brand and functionality. */
+@media screen {
+  :root { --fleet-design-accent: #e88e65; --fleet-design-radius: 18px; }
+  .hero-title,.section-title { text-wrap: balance; }
+  :where(p, li) { overflow-wrap: break-word; }
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+  .card,.experience-card,.port-card { border-radius: var(--fleet-design-radius); }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .card:hover,.experience-card:hover,.port-card:hover { box-shadow: 0 12px 30px rgb(7 29 41 / 12%); }
+  }
+  .btn { border-radius: 12px; }
+  @media (pointer: coarse) { .btn { min-height: 44px; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    .btn { transition-duration: 0.01ms !important; }
+  }
+}
