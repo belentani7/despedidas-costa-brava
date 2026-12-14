@@ -134,3 +134,4 @@ public/vendor/
 *.temp
 *.orig
 *.rej
+_site/
