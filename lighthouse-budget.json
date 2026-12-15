@@ -1,0 +1,22 @@
+﻿{
+  "extends": "lighthouse:default",
+  "settings": {
+    "onlyAudits": ["first-contentful-paint","largest-contentful-paint","cumulative-layout-shift","total-blocking-time","speed-index","interactive"],
+    "preset": "desktop",
+    "formFactor": "desktop"
+  },
+  "budgets": [
+    {
+      "path": "/*",
+      "timing": {
+        "first-contentful-paint": 2500,
+        "largest-contentful-paint": 2500,
+        "cumulative-layout-shift": 0.1,
+        "total-blocking-time": 200,
+        "speed-index": 3000,
+        "interactive": 3000
+      }
+    }
+  ]
+}
+

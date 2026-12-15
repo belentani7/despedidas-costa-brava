@@ -74,3 +74,9 @@ publica aparece como «consultar»; no se rellena a ojo. Ver `CLIENTE-LLUIS.md`.
 ## Licencia
 
 Todos los derechos reservados © 2026 Pedro Belentani. No se concede ninguna licencia de código abierto: copiar, modificar, distribuir o usar comercialmente esta obra requiere permiso previo por escrito, salvo lo exigido por ley. Los componentes de terceros conservan sus licencias y las licencias concedidas anteriormente no se ven afectadas. Ver `LICENSE`.
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.

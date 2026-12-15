@@ -3,12 +3,12 @@
    Dos caminos, en este orden:
      1. TTS neuronal del servidor (/api/tts.php) con un voice id por idioma.
      2. Voces del navegador filtradas por calidad: se descartan siempre las de
-        Microsoft, que en Windows son las que suenan a mÃ¡quina.
-   Nunca arranca sola: el usuario la activa con un botÃ³n (gesto de usuario que
+        Microsoft, que en Windows son las que suenan a máquina.
+   Nunca arranca sola: el usuario la activa con un botón (gesto de usuario que
    los navegadores exigen para reproducir audio).
    ========================================================================== */
 
-/* CÃ³digos BCP-47 por idioma del sitio. */
+/* Códigos BCP-47 por idioma del sitio. */
 const LOCALE_TAGS = {
   es: ['es-ES', 'es-MX', 'es-AR', 'es'],
   ca: ['ca-ES', 'ca'],
@@ -23,17 +23,17 @@ const LOCALE_TAGS = {
   sv: ['sv-SE', 'sv'],
 };
 
-/* Voces conocidas por su calidad. El resto se puntÃºa por heurÃ­stica. */
+/* Voces conocidas por su calidad. El resto se puntúa por heurística. */
 const GOOD_VOICES = [
   /google/i, /\bneural\b/i, /\benhanced\b/i, /\bpremium\b/i, /\bnatural\b/i,
-  /siri/i, /m[oÃ³]nica/i, /paulina/i, /helena/i, /elvira/i, /lucia/i,
-  /amelie|am[Ã©e]lie|l[Ã©e]a|thomas|audrey/i, /anna|petra|markus/i,
+  /siri/i, /m[oó]nica/i, /paulina/i, /helena/i, /elvira/i, /lucia/i,
+  /amelie|am[ée]lie|l[ée]a|thomas|audrey/i, /anna|petra|markus/i,
   /lotte|fenna|daan/i, /alice|elsa|luca|isabella/i, /ines|catarina|duarte/i,
   /paulina|marek|ewa|zosia/i, /milena|alena|dmitri/i, /alva|klara|oskar/i,
 ];
 
 /* Microsoft no: es literalmente lo que el usuario quiere evitar. */
-const BAD_VOICES = [/microsoft/i, /\bmark\b/i, /zira/i, /david desktop/i, /ra[Ãºu]l/i, /pablo/i, /sabina/i];
+const BAD_VOICES = [/microsoft/i, /\bmark\b/i, /zira/i, /david desktop/i, /ra[úu]l/i, /pablo/i, /sabina/i];
 
 function scoreVoice(voice, lang) {
   let score = 0;
@@ -42,7 +42,7 @@ function scoreVoice(voice, lang) {
   if (GOOD_VOICES.some(rx => rx.test(name))) score += 40;
   if (/^es-ES|^ca-ES|^fr-FR|^de-DE|^it-IT|^pt-PT|^ru-RU|^sv-SE/i.test(voice.lang || '')) score += 12;
   if ((voice.lang || '').toLowerCase().startsWith(lang.toLowerCase())) score += 8;
-  // Las voces en red suelen ser neuronales; las locales suenan mÃ¡s sintÃ©ticas
+  // Las voces en red suelen ser neuronales; las locales suenan más sintéticas
   if (voice.localService === false) score += 10;
   if (voice.default) score += 2;
   return score;
@@ -234,7 +234,7 @@ export class Speech {
     this.status = 'idle';
   }
 
-  /** Para diagnÃ³stico y para la pÃ¡gina de ajustes del equipo. */
+  /** Para diagnóstico y para la página de ajustes del equipo. */
   async inspect() {
     const voices = await this.loadVoices();
     const tags = LOCALE_TAGS[this.lang] || [this.lang];

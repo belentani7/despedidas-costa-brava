@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Despedidas Costa Brava â€” arranque
+   Despedidas Costa Brava "” arranque
    Sin framework, sin cookies, sin terceros en la carga inicial.
    ========================================================================== */
 
@@ -15,7 +15,7 @@ import { Smooth } from './smooth.js';
 
   const lang = document.documentElement.lang || 'es';
 
-  /* ---------- NavegaciÃ³n mÃ³vil ---------- */
+  /* ---------- Navegación móvil ---------- */
   function initMobileNav() {
     const toggle = $('#menu');
     const links = $('#navlinks');
@@ -50,7 +50,7 @@ import { Smooth } from './smooth.js';
     });
   }
 
-  /* ---------- ApariciÃ³n al hacer scroll ---------- */
+  /* ---------- Aparición al hacer scroll ---------- */
   function initReveal() {
     const nodes = $$('.reveal');
     if (!nodes.length) return;

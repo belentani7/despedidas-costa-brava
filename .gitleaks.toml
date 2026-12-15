@@ -6,38 +6,37 @@ version = "1.0"
 
 [allowlist]
 description = "Allowlist para falsos positivos conocidos en el ecosistema"
-# paths usa regex (no glob) - escapados correctamente
 paths = [
-    ".*\\.md$",
-    ".*\\.txt$",
-    ".*\\.json$",
-    ".*\\.yaml$",
-    ".*\\.yml$",
-    ".*\\.toml$",
-    ".*\\.html$",
-    ".*\\.css$",
-    ".*\\.js$",
-    ".*\\.ts$",
-    ".*\\.tsx$",
-    ".*\\.py$",
-    ".*\\.ipynb$",
-    "package-lock\\.json$",
-    "pnpm-lock\\.yaml$",
-    "uv\\.lock$",
-    "yarn\\.lock$",
-    "Cargo\\.lock$",
-    "go\\.sum$",
-    ".*\\.lock$",
-    "dist/.*",
-    "build/.*",
-    "\\.next/.*",
-    "node_modules/.*",
-    "\\.venv/.*",
-    "venv/.*",
-    "__pycache__/.*",
-    ".*\\.log$",
-    ".*\\.bak$",
-    ".*\\.backup$",
+    "*.md",
+    "*.txt",
+    "*.json",
+    "*.yaml",
+    "*.yml",
+    "*.toml",
+    "*.html",
+    "*.css",
+    "*.js",
+    "*.ts",
+    "*.tsx",
+    "*.py",
+    "*.ipynb",
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "uv.lock",
+    "yarn.lock",
+    "Cargo.lock",
+    "go.sum",
+    "*.lock",
+    "dist/**",
+    "build/**",
+    ".next/**",
+    "node_modules/**",
+    ".venv/**",
+    "venv/**",
+    "__pycache__/**",
+    "*.log",
+    "*.bak",
+    "*.backup",
 ]
 
 # Patrones permitidos (falsos positivos comunes en código de ejemplo/docs)
@@ -52,8 +51,9 @@ regexes = [
     '''[A-Za-z0-9+/]{20,}={0,2}''',
 ]
 
+[rules]
 # ─────────────────────────────────────────────────────────────────────────────
-# Rules — Definidos como array tables [[rules]] (requerido por gitleaks)
+# API Keys genéricas
 # ─────────────────────────────────────────────────────────────────────────────
 [[rules]]
 id = "generic-api-key"

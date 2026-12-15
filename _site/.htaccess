@@ -1,0 +1,56 @@
+# Bluesail Costa Brava ? hosting PHP del cliente
+# Sirve el sitio est?tico y protege el endpoint del asistente.
+
+Options -Indexes
+DirectoryIndex index.html index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # HTTPS obligatorio
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+  # Idioma por defecto en la ra?z
+  RewriteRule ^$ /es/ [R=302,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+  # El HTML cambia con cada despliegue; los assets llevan hash en el nombre
+  <FilesMatch "\.html$">
+    Header always set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|svg|woff2|png|jpg|webp|avif)$">
+    Header always set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# Ficheros que no deben descargarse nunca
+<FilesMatch "^(\.ai-key|\.env|\.git.*|.*\.key|.*\.pem|composer\.(json|lock)|package(-lock)?\.json)$">
+  Require all denied
+</FilesMatch>
+
+# Sin listado ni ejecuci?n de scripts fuera de /api
+<IfModule mod_php.c>
+  php_value expose_php Off
+  php_value display_errors Off
+  php_value log_errors On
+</IfModule>
+
+ErrorDocument 404 /es/404.html

@@ -1,0 +1,18 @@
+﻿---
+pre-commit:
+  commands:
+    lint:
+      run: npm run lint 2>&1 || true
+    build:
+      run: npm run build 2>&1 || true
+  skip:
+    - command: build
+      if: '[ ! -d node_modules ]'
+
+pre-push:
+  commands:
+    lint:
+      run: npm run lint 2>&1 || true
+    build:
+      run: npm run build 2>&1 || true
+

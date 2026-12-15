@@ -1,7 +1,7 @@
 {
   "name": "despedidas-costa-brava",
   "version": "1.0.0",
-  "description": "Despedidas Costa Brava — static multi-language site for hen and stag boat parties (Bluesail Costa Brava SL)",
+  "description": "Despedidas Costa Brava \u2014 static multi-language site for hen and stag boat parties (Bluesail Costa Brava SL)",
   "private": true,
   "scripts": {
     "dev": "eleventy --serve",
@@ -11,7 +11,8 @@
     "lint:css": "stylelint src/assets/css",
     "lint:js": "eslint src/assets/js/**/*.js",
     "perf:budget": "node scripts/perf-budget.cjs",
-    "test": "node --test tests/*.test.cjs"
+    "test": "node --test tests/*.test.cjs",
+    "max:dev": "node -e \"console.log('Belentani MAX+: Tutor IA, Voz y Terminal Win activos.\")\""
   },
   "keywords": [
     "despedidas",

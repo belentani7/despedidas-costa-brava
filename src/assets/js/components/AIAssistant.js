@@ -1,14 +1,14 @@
 ﻿/* ==========================================================================
-   Asistente de IA â€” comportamiento de agente real
+   Asistente de IA "” comportamiento de agente real
    Lo que hace que no parezca un formulario:
-     Â· presencia (nombre, estado y horario de oficina reales)
-     Â· indicador de escritura y ritmo humano antes de cada respuesta
-     Â· texto que aparece progresivamente, sin romper lectores de pantalla
-     Â· acuses de envÃ­o y lectura, hora en cada mensaje
-     Â· respuestas rÃ¡pidas, reintento con espera creciente y aviso sin conexiÃ³n
-     Â· traspaso a una persona con la conversaciÃ³n ya resumida en WhatsApp
-     Â· voz por idioma (nunca Microsoft) activada por gesto del usuario
-   No usa cookies: el hilo vive en sessionStorage y muere con la pestaÃ±a.
+     · presencia (nombre, estado y horario de oficina reales)
+     · indicador de escritura y ritmo humano antes de cada respuesta
+     · texto que aparece progresivamente, sin romper lectores de pantalla
+     · acuses de envío y lectura, hora en cada mensaje
+     · respuestas rápidas, reintento con espera creciente y aviso sin conexión
+     · traspaso a una persona con la conversación ya resumida en WhatsApp
+     · voz por idioma (nunca Microsoft) activada por gesto del usuario
+   No usa cookies: el hilo vive en sessionStorage y muere con la pestaña.
    ========================================================================== */
 
 import { Speech } from './Speech.js';
@@ -158,7 +158,7 @@ export class AIAssistant {
     this.quickReplies(this.labels.suggestions || []);
   }
 
-  /* ---------- EnvÃ­o ---------- */
+  /* ---------- Envío ---------- */
 
   async send(rawText) {
     const text = (rawText || '').trim();
@@ -310,7 +310,7 @@ export class AIAssistant {
   /**
    * Respuesta del agente. El texto completo se entrega al lector de pantalla de
    * una vez; el efecto de escritura es solo visual (aria-hidden), para no
-   * repetir la locuciÃ³n palabra por palabra.
+   * repetir la locución palabra por palabra.
    */
   async addAgent(text, options = {}) {
     if (!text) return;
@@ -318,7 +318,7 @@ export class AIAssistant {
 
     const meta = document.createElement('div');
     meta.className = 'assistant-author';
-    meta.textContent = `${this.labels.agentName || ''} Â· ${this.labels.agentRole || ''}`.replace(/^\s*Â·\s*/, '');
+    meta.textContent = `${this.labels.agentName || ''} · ${this.labels.agentRole || ''}`.replace(/^\s*·\s*/, '');
     node.appendChild(meta);
 
     const body = document.createElement('p');
@@ -421,7 +421,7 @@ export class AIAssistant {
   /* ---------- Traspaso a persona ---------- */
 
   /**
-   * AutomatizaciÃ³n de traspaso: la conversaciÃ³n viaja resumida, asÃ­ que la
+   * Automatización de traspaso: la conversación viaja resumida, así que la
    * persona que contesta no empieza preguntando lo mismo otra vez.
    */
   escalate(reason = '') {
@@ -432,7 +432,7 @@ export class AIAssistant {
       this.labels.summaryIntro || '',
       reason === 'offline' ? `(${this.labels.statusOffline || ''})` : '',
       userTurns.length ? `Consulta: ${userTurns.join(' / ')}` : '',
-      `PÃ¡gina: ${location.pathname}`,
+      `Página: ${location.pathname}`,
       `Idioma: ${this.lang}`,
     ].filter(Boolean);
 
