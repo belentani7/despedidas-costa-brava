@@ -27,7 +27,7 @@
   "author": "BELENTANI",
   "license": "UNLICENSED",
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy": "^3.2.0",
     "eslint": "^8.56.0",
     "htmlhint": "^1.1.4",
     "serve": "^14.2.0",
